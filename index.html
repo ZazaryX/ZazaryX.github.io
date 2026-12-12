@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <style>:root{--primary:#808080;--secondary:#a0a0a0;--light:#d0d0d0;--accent:#b0b0b0;--dark-bg:#0a0a0f;--darker-bg:#050508;--accent-gray:#2a2a35;--light-gray:#c8c8d0;--white:#fff;--shadow-color:rgba(200,200,208,.1);--glow-white:0 0 20px rgba(255,255,255,.3);--glow-gray:0 0 15px rgba(200,200,208,.4);--line:rgba(200,200,208,.12);--line-strong:rgba(200,200,208,.22);--bg-modal:rgba(4,4,8,.72);--nav-h:80px;--ease:cubic-bezier(.22,1,.36,1);--ease-out:cubic-bezier(.16,1,.3,1);--ease-spring:cubic-bezier(.34,1.56,.64,1);--z-preloader:99999;--z-scroll:10000;--z-nav:1000;--z-modal:12000;--z-zoom:14000;--z-egg:100040;--z-skip:100000;--font-cjk:'Noto Sans JP';--font-sans:'Rajdhani',var(--font-cjk),system-ui,-apple-system,'Segoe UI',sans-serif;--font-display:'Rajdhani',var(--font-cjk),system-ui,sans-serif;--font-mono:'Orbitron','Rajdhani',var(--font-cjk),ui-monospace,'SF Mono',monospace;color-scheme:dark}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{scroll-padding-top:var(--nav-h);-webkit-text-size-adjust:100%;background:#050508;scrollbar-gutter:stable}body{background:linear-gradient(135deg,var(--darker-bg) 0,var(--dark-bg) 100%);min-height:100vh;color:var(--light);font-family:var(--font-sans);font-size:1rem;line-height:1.55;font-weight:400;overflow-x:hidden;position:relative;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}#hero{min-height:100vh;min-height:100svh;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#050508}.hero-bg,.hero-static,.hero-video-stack{position:absolute;inset:0;width:100%;height:100%}.hero-bg,.hero-static{background:#050508}.hero-static{z-index:0;display:block}.hero-video-stack{z-index:1;opacity:0;pointer-events:none;background:transparent}.hero-mobile-video{position:absolute;inset:0;z-index:1;display:none;width:100%;height:100%;object-fit:cover;opacity:0;background:transparent}.hero-bg{overflow:hidden}.hero-static img{display:block;width:100%;height:100%;object-fit:cover;background:#050508}.bg-video{position:absolute;top:50%;left:50%;width:100%;height:100%;min-width:100%;min-height:100%;object-fit:cover;transform:translate3d(-50%,-50%,0);background:transparent}.hero-identity{position:relative;z-index:6;text-align:center;padding:0 24px;color:#d0d0d0}.hero-kicker{font:600 .875rem/1 'Orbitron',system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:rgba(232,232,240,.6);margin-bottom:24px}.hero-identity h1{font:800 clamp(3rem,1.6rem + 7vw,6rem)/1.05 'Rajdhani','Noto Sans JP',system-ui,sans-serif;letter-spacing:.04em;color:#fff;text-shadow:0 0 42px rgba(255,255,255,.22),0 10px 40px rgba(0,0,0,.5)}.hero-identity h1 em{display:block;font-style:normal;font-weight:400;font-size:.22em;letter-spacing:.22em;opacity:.45;margin-top:16px}.hero-rule{width:56px;height:1px;margin:28px auto 18px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.8),transparent)}.hero-tag{font:500 1.125rem/1.55 'Rajdhani',system-ui,sans-serif;letter-spacing:.12em;color:rgba(220,220,228,.78);text-transform:uppercase}.hero-cta{display:inline-flex;align-items:center;gap:6px;margin-top:36px;padding:14px 30px;min-height:52px;color:#fff;text-decoration:none;border:1px solid rgba(200,200,208,.4);border-radius:999px;background:#0a0a0f;font:700 .875rem/1.2 'Orbitron',system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase}body:not(.hero-ready) #mainNav,body:not(.hero-ready) .chrome-right,body:not(.hero-ready) .mobile-nav-toggle,body:not(.hero-ready) .mobile-nav-pill,body:not(.hero-ready) .mobile-drawer-backdrop,body:not(.hero-ready) .scroll-progress,body:not(.hero-ready) .side-rail,body:not(.hero-ready) .parallax-bg,body:not(.hero-ready) .sakura-container,body:not(.hero-ready) .scroll-indicator,body:not(.hero-ready) .skip-link{display:none}#preloader{display:flex}.preloader-content{visibility:hidden}#preloader .preloader-content.is-in{visibility:visible}@media(max-width:640px){.hero-identity{padding-top:80px}.hero-kicker{font-size:.75rem;margin-bottom:18px}.hero-identity h1{font-size:clamp(2.5rem,14vw,4rem)}.hero-cta{margin-top:28px;padding:12px 22px;min-height:48px;font-size:.75rem}}body.no-js #preloader{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .28s ease,visibility .28s ease}body.no-js .reveal{opacity:1;transform:none}#preloader{position:fixed;inset:0;background:var(--darker-bg);display:flex;align-items:center;justify-content:center;z-index:var(--z-preloader);overflow:hidden;transition:opacity .28s ease,visibility .28s ease}#preloader.is-done{opacity:0;visibility:hidden;pointer-events:none}.preloader-content{position:relative;text-align:center;padding:48px 56px 40px;min-width:min(420px,calc(100vw - 48px))}.preloader-text{font-family:var(--font-display);font-size:clamp(2.5rem,1.8rem + 3.4vw,3.75rem);font-weight:800;letter-spacing:.22em;color:#fff;background:linear-gradient(180deg,#fff,#9a9aa8);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;line-height:1.05;animation:none;opacity:1}.preloader-kanji{position:absolute;top:50%;left:50%;transform:translate(-50%,-54%);font-family:var(--font-cjk),sans-serif;font-size:clamp(5.5rem,20vw,9.5rem);font-weight:700;opacity:.07;pointer-events:none;letter-spacing:.08em}.preloader-kicker{margin:0 0 22px;font:600 clamp(.75rem,.72rem + .15vw,.8125rem)/1.55 var(--font-mono);letter-spacing:.22em;text-transform:uppercase;color:rgba(220,220,228,.55)}.preloader-status{margin:0;font:600 .6875rem/1.55 var(--font-mono);letter-spacing:.22em;text-transform:uppercase;color:rgba(200,200,208,.5)}.preloader-bar{width:148px;height:1px;margin:30px auto 16px;background:rgba(255,255,255,.1);overflow:hidden}.preloader-bar i{display:block;width:0;height:100%;background:linear-gradient(90deg,transparent,#fff);transition:width .24s var(--ease-out)}@keyframes preLetter{from{transform:translateY(4px)}to{transform:none}}.preloader-kanji,.preloader-kicker,.preloader-text,.preloader-status{transition:opacity .45s var(--ease-out)}
+.preloader-content:not(.is-in) .preloader-kanji,.preloader-content:not(.is-in) .preloader-kicker,.preloader-content:not(.is-in) .preloader-text,.preloader-content:not(.is-in) .preloader-status{opacity:0}
+.preloader-skip{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:28px;min-height:44px;padding:12px 28px;font-family:var(--font-mono);font-size:.6875rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.04);border:1px solid rgba(200,200,208,.3);border-radius:999px;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .3s var(--ease-out),transform .3s var(--ease-out),visibility .3s ease,border-color .2s ease,box-shadow .2s ease}
+.preloader-skip.is-shown{opacity:1;visibility:visible;transform:none}
+.preloader-skip.is-shown:hover,.preloader-skip.is-shown:focus-visible{border-color:rgba(255,255,255,.55);box-shadow:0 0 20px rgba(255,255,255,.16)}
+.preloader-skip:focus-visible{outline:2px solid rgba(255,255,255,.7);outline-offset:3px}
+.preloader-skip:active{transform:translateY(1px)}
+.skip-bracket{color:rgba(255,255,255,.66);transition:transform .35s var(--ease-out),color .2s ease}
+.preloader-skip .skip-bracket:first-child{transform:translateX(7px)}
+.preloader-skip .skip-bracket:last-child{transform:translateX(-7px)}
+.preloader-skip.is-shown .skip-bracket:first-child,.preloader-skip.is-shown .skip-bracket:last-child{transform:none}
+.preloader-skip.is-shown:hover .skip-bracket:first-child,.preloader-skip.is-shown:focus-visible .skip-bracket:first-child{transform:translateX(-3px)}
+.preloader-skip.is-shown:hover .skip-bracket:last-child,.preloader-skip.is-shown:focus-visible .skip-bracket:last-child{transform:translateX(3px)}
+.preloader-skip.is-shown:hover .skip-bracket,.preloader-skip.is-shown:focus-visible .skip-bracket{color:rgba(255,255,255,.95)}
+@media (prefers-reduced-motion:reduce){.preloader-skip,.skip-bracket{transition:none}.preloader-skip .skip-bracket:first-child,.preloader-skip .skip-bracket:last-child{transform:none}}
+/* The baked sections below the fold keep their markup in the HTML, but the
+   browser skips their layout and paint until they approach the viewport:
+   crawlers and no-JS visitors still get the whole page, first paint does not
+   pay for ~10k px of it. The sizes are the measured section heights at each
+   breakpoint, so the scrollbar is right before a section renders once. */
+#aboutText,#valueGrid,#skillGroups,#timeline,#useGrid,#hwGrid,#faqList,#priceGrid,#priceTerms{content-visibility:auto}
+#aboutText{contain-intrinsic-size:auto 433px}
+#valueGrid{contain-intrinsic-size:auto 289px}
+#skillGroups{contain-intrinsic-size:auto 1324px}
+#timeline{contain-intrinsic-size:auto 22px}
+#useGrid{contain-intrinsic-size:auto 306px}
+#hwGrid{contain-intrinsic-size:auto 280px}
+#faqList{contain-intrinsic-size:auto 1626px}
+#priceGrid{contain-intrinsic-size:auto 527px}
+#priceTerms{contain-intrinsic-size:auto 366px}
+@media (max-width:768px){
+#aboutText{contain-intrinsic-size:auto 828px}
+#valueGrid{contain-intrinsic-size:auto 683px}
+#skillGroups{contain-intrinsic-size:auto 3258px}
+#timeline{contain-intrinsic-size:auto 16px}
+#useGrid{contain-intrinsic-size:auto 890px}
+#hwGrid{contain-intrinsic-size:auto 623px}
+#faqList{contain-intrinsic-size:auto 1771px}
+#priceGrid{contain-intrinsic-size:auto 1344px}
+#priceTerms{contain-intrinsic-size:auto 615px}
+}
+</style>
+    <meta name="theme-color" content="#050508">
+    <meta name="color-scheme" content="dark">
+    <meta name="application-name" content="Zazary">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Zazary">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="description" content="Zazary (Artyom) - developer, artist, and technical director. Portfolio: 2D/3D animation, GFX, design, and systems work.">
+    <meta name="author" content="Artyom (Zazary)">
+    <meta name="keywords" content="zazary, artyom, portfolio, developer, artist, technical director, animation, gfx, design, noxyrium, blender, after effects, opengl, glsl, minecraft, forge">
+    <meta name="robots" content="index, follow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://telegram.org 'unsafe-hashes' 'sha256-1jAmyYXcRq6zFldLe/GCgIDJBiOONdXjTLgEFMDnDSM=' 'sha256-jgyeayTuDn3BlWuj8+EWDBAEaE6QxcHuGPlJiG3M/2w='; script-src-attr 'unsafe-hashes' 'sha256-1jAmyYXcRq6zFldLe/GCgIDJBiOONdXjTLgEFMDnDSM='; style-src 'self' 'sha256-nHv65d+bn/n+y11xVzcZ2WDkfW40lxoRbfRlH7bBa3Q='; img-src 'self' data:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+    <title>Zazary - developer · artist · technical director</title>
+    <link rel="canonical" href="https://zazaryx.github.io/">
+    <link rel="icon" href="images/favicon-48.png" type="image/png" sizes="48x48">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" sizes="180x180">
+    <link rel="sitemap" type="application/xml" href="sitemap.xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Zazary">
+    <meta property="og:title" content="Zazary - developer · artist · technical director">
+    <meta property="og:description" content="Portfolio of Artyom (Zazary). Animation, GFX, design, technical direction.">
+    <meta property="og:image" content="https://zazaryx.github.io/images/og.jpg">
+    <meta property="og:image:alt" content="Zazary - developer, artist, technical director">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:url" content="https://zazaryx.github.io/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Zazary - developer · artist · technical director">
+    <meta name="twitter:description" content="Portfolio of Artyom (Zazary). Animation, GFX, design, technical direction.">
+    <meta name="twitter:image" content="https://zazaryx.github.io/images/og.jpg">
+    <meta name="twitter:creator" content="@ZazaryXS">
+    <script type="application/ld+json">{
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "@id": "https://zazaryx.github.io/#profile",
+      "url": "https://zazaryx.github.io/",
+      "name": "Zazary - developer · artist · technical director",
+      "dateModified": "2026-12-12",
+      "inLanguage": "en",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://zazaryx.github.io/#person",
+        "name": "Artyom (Zazary)",
+        "alternateName": "Zazary",
+        "url": "https://zazaryx.github.io/",
+        "image": "https://zazaryx.github.io/images/og.jpg",
+        "jobTitle": "Developer, Artist, Technical Director",
+        "description": "Developer, artist, and technical director working across 2D/3D animation, GFX, design, and systems programming.",
+        "knowsAbout": ["C++", "C#", "Python", "OpenGL", "GLSL", "Reverse engineering", "Blender", "After Effects", "Photoshop", "Minecraft modding", "Live2D", "Goo Engine"],
+        "sameAs": [
+          "https://github.com/ZazaryX",
+          "https://x.com/ZazaryXS",
+          "https://t.me/ZazaryX"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "name": "Telegram bot",
+          "url": "https://t.me/zazarymaru_bot"
+        }
+      }
+    }</script>
+    <script type="application/ld+json">{
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://zazaryx.github.io/#website",
+      "url": "https://zazaryx.github.io/",
+      "name": "Zazary",
+      "alternateName": "Zazary Realm",
+      "description": "Portfolio of Artyom (Zazary): 2D/3D animation, GFX, design and systems work.",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://zazaryx.github.io/#person" }
+    }</script>
+    <script type="application/ld+json">{
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Zazary - portfolio",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Flourite",
+            "url": "https://zazaryx.github.io/#work-flourite",
+            "image": "https://zazaryx.github.io/portfolio/thumbs/flourite-poster-640.webp",
+            "dateCreated": "2026-05"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Makima Avatar GFX",
+            "url": "https://zazaryx.github.io/#work-makima",
+            "image": "https://zazaryx.github.io/portfolio/thumbs/makima-960.webp",
+            "dateCreated": "2026-09"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Gojo Bot Avatar",
+            "url": "https://zazaryx.github.io/#work-gojobot",
+            "image": "https://zazaryx.github.io/portfolio/thumbs/gojobot-960.webp",
+            "dateCreated": "2026-09"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Toji Avatar GFX",
+            "url": "https://zazaryx.github.io/#work-toji",
+            "image": "https://zazaryx.github.io/portfolio/thumbs/toji-960.webp",
+            "dateCreated": "2025-12"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Zani Avatar GFX",
+            "url": "https://zazaryx.github.io/#work-greenvert",
+            "image": "https://zazaryx.github.io/portfolio/thumbs/backgroundPfone3-960.webp",
+            "dateCreated": "2025-12"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Gabimaru Banner GFX",
+            "url": "https://zazaryx.github.io/#work-banner",
+            "image": "https://zazaryx.github.io/portfolio/thumbs/banner-960.webp",
+            "dateCreated": "2025-08"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Benimaru Avatar GFX",
+            "url": "https://zazaryx.github.io/#work-benim",
+            "image": "https://zazaryx.github.io/portfolio/thumbs/benim-960.webp",
+            "dateCreated": "2026-03"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Gojo Avatar GFX",
+            "url": "https://zazaryx.github.io/#work-gojo",
+            "image": "https://zazaryx.github.io/portfolio/thumbs/gojos2-960.webp",
+            "dateCreated": "2025-10"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Quest 3",
+            "url": "https://zazaryx.github.io/#work-quest",
+            "image": "https://zazaryx.github.io/portfolio/thumbs/quest323-960.webp",
+            "dateCreated": "2026-01"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Evelyn · Full Render",
+            "url": "https://zazaryx.github.io/#work-evelyn",
+            "image": "https://zazaryx.github.io/portfolio/thumbs/evelyn-960.webp",
+            "dateCreated": "2026-11",
+            "creativeWorkStatus": "InProgress"
+          }
+        }
+      ],
+      "creator": { "@id": "https://zazaryx.github.io/#person" }
+    }</script>
+    <link rel="preload" href="fonts/rajdhani-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/rajdhani-bold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/rajdhani-medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/rajdhani-semibold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/noto-display.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="css/fa.min.css?v=20261212e" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="css/fa.min.css?v=20261212e">
+    </noscript>
+    <link rel="preload" href="css/style.min.css?v=20261212e" as="style" fetchpriority="low" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="css/style.min.css?v=20261212e">
+    </noscript>
+  </head>
+  <body class="lang-en no-js" data-state="loading">
+      <svg class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="ic-adobeaftereffects" viewBox="0 0 24 24"><path fill="currentColor" d="M8.54 10.73c-.1-.31-.19-.61-.29-.92s-.19-.6-.27-.89c-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29c-.15.48-.3.98-.46 1.48c-.13.51-.29.98-.44 1.4h2.54c-.06-.21-.14-.46-.23-.72c-.09-.27-.18-.56-.27-.86m8.58-.29c-.55-.03-1.07.26-1.33.76c-.12.23-.19.47-.22.72h2.109c.26 0 .45 0 .57-.01c.08-.01.16-.03.23-.08v-.1a1.32 1.32 0 0 0-1.359-1.29M19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3m-7.04 16.511h-2.09c-.07.01-.14-.041-.16-.11l-.82-2.4H5.92l-.76 2.36c-.02.09-.1.15-.19.14H3.09c-.11 0-.14-.06-.11-.18L6.2 7.39c.03-.1.06-.19.1-.31c.04-.21.06-.43.06-.65c-.01-.05.03-.1.08-.11h2.59c.07 0 .12.03.13.08l3.65 10.25c.03.11.001.161-.1.161m7.851-3.991c-.021.189-.031.33-.041.42c-.01.07-.069.13-.14.13c-.06 0-.17.01-.33.021q-.237.03-.579.029c-.23 0-.471-.04-.73-.04h-3.17c.039.31.14.62.31.89a1.6 1.6 0 0 0 .729.601c.4.17.841.26 1.281.25c.35-.011.699-.04 1.039-.11a3.7 3.7 0 0 0 .891-.23c.05-.039.08-.02.08.08v1.531c0 .039-.01.08-.021.119a.24.24 0 0 1-.069.07c-.32.14-.65.24-1 .3c-.471.09-.94.13-1.42.12c-.761 0-1.4-.12-1.92-.35a3.4 3.4 0 0 1-1.261-.95c-.319-.39-.55-.83-.69-1.31a5.1 5.1 0 0 1-.209-1.461c0-.539.08-1.07.25-1.59c.16-.5.41-.96.75-1.37c.33-.4.739-.72 1.209-.95s1.03-.31 1.67-.31a3.6 3.6 0 0 1 1.55.31c.41.18.77.45 1.05.8c.26.34.47.72.601 1.14c.129.4.189.81.189 1.22c0 .24-.01.45-.019.64"/></symbol>
+        <symbol id="ic-adobephotoshop" viewBox="0 0 24 24"><path fill="currentColor" d="M9.85 8.42c-.37-.15-.77-.21-1.18-.2c-.26 0-.49 0-.68.01c-.2-.01-.34 0-.41.01v3.36c.14.01.27.02.39.02h.53c.39 0 .78-.06 1.15-.18c.32-.09.6-.28.82-.53c.21-.25.31-.59.31-1.03c.01-.31-.07-.62-.23-.89a1.45 1.45 0 0 0-.7-.57M19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.899c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3m-7.391 11.65c-.399.56-.959.98-1.609 1.22c-.68.25-1.43.34-2.25.34c-.24 0-.4 0-.5-.01s-.24-.01-.43-.01v3.209c.01.07-.04.131-.11.141H5.52c-.08 0-.12-.041-.12-.131V6.42c0-.07.03-.11.1-.11c.17 0 .33 0 .56-.01c.24-.01.49-.01.76-.02s.56-.01.87-.02s.61-.01.91-.01c.82 0 1.5.1 2.06.31c.5.17.96.45 1.34.82c.32.32.57.71.73 1.14c.149.42.229.85.229 1.3q.002 1.29-.6 2.13m7.091 3.89c-.28.4-.671.709-1.12.891c-.49.209-1.09.318-1.811.318c-.459 0-.91-.039-1.359-.129c-.35-.061-.7-.17-1.02-.32c-.07-.039-.121-.109-.111-.189v-1.74c0-.029.011-.07.041-.09c.029-.02.06-.01.09.01c.39.23.8.391 1.24.49c.379.1.779.15 1.18.15c.38 0 .65-.051.83-.141c.16-.07.27-.24.27-.42c0-.141-.08-.27-.24-.4c-.16-.129-.489-.279-.979-.471c-.51-.18-.979-.42-1.42-.719a2.6 2.6 0 0 1-.761-.85a2.16 2.16 0 0 1-.229-1.021c0-.43.12-.84.341-1.21c.25-.4.619-.72 1.049-.92c.469-.239 1.059-.349 1.769-.349c.41 0 .83.03 1.24.09c.3.04.59.12.86.23c.039.01.08.05.1.09c.01.04.02.08.02.12v1.63c0 .04-.02.08-.05.1c-.09.02-.14.02-.18 0c-.3-.16-.62-.27-.96-.34c-.37-.08-.74-.13-1.12-.13c-.2-.01-.41.02-.601.07c-.129.03-.24.1-.31.2c-.05.08-.08.18-.08.27s.04.18.101.26c.09.11.209.2.34.27c.229.12.47.23.709.33c.541.18 1.061.43 1.541.73c.33.209.6.49.789.83c.16.318.24.67.23 1.029c.011.471-.129.94-.389 1.331"/></symbol>
+        <symbol id="ic-blender" viewBox="0 0 24 24"><path fill="currentColor" d="M12.51 13.214c.046-.8.438-1.506 1.03-2.006a3.42 3.42 0 0 1 2.212-.79c.85 0 1.631.3 2.211.79c.592.5.983 1.206 1.028 2.005c.045.823-.285 1.586-.865 2.153a3.4 3.4 0 0 1-2.374.938a3.4 3.4 0 0 1-2.376-.938c-.58-.567-.91-1.33-.865-2.152M7.35 14.831c.006.314.106.922.256 1.398a7.4 7.4 0 0 0 1.593 2.757a8.2 8.2 0 0 0 2.787 2.001a8.95 8.95 0 0 0 3.66.76a9 9 0 0 0 3.657-.772a8.3 8.3 0 0 0 2.785-2.01a7.4 7.4 0 0 0 1.592-2.762a7 7 0 0 0 .25-3.074a7.1 7.1 0 0 0-1.016-2.779a7.8 7.8 0 0 0-1.852-2.043h.002L13.566 2.55l-.02-.015c-.492-.378-1.319-.376-1.86.002c-.547.382-.609 1.015-.123 1.415l-.001.001l3.126 2.543l-9.53.01h-.013c-.788.001-1.545.518-1.695 1.172c-.154.665.38 1.217 1.2 1.22V8.9l4.83-.01l-8.62 6.617l-.034.025c-.813.622-1.075 1.658-.563 2.313c.52.667 1.625.668 2.447.004L7.414 14s-.069.52-.063.831zm12.09 1.741c-.97.988-2.326 1.548-3.795 1.55c-1.47.004-2.827-.552-3.797-1.538a4.5 4.5 0 0 1-1.036-1.622a4.28 4.28 0 0 1 .282-3.519a4.7 4.7 0 0 1 1.153-1.371c.942-.768 2.141-1.183 3.396-1.185c1.256-.002 2.455.41 3.398 1.175c.48.391.87.854 1.152 1.367a4.3 4.3 0 0 1 .522 1.706a4.2 4.2 0 0 1-.239 1.811a4.5 4.5 0 0 1-1.035 1.626"/></symbol>
+        <symbol id="ic-bug-outline" viewBox="0 0 24 24"><path fill="currentColor" d="M20 8h-2.81c-.45-.8-1.07-1.5-1.82-2L17 4.41L15.59 3l-2.17 2.17a6 6 0 0 0-2.83 0L8.41 3L7 4.41L8.62 6c-.75.5-1.36 1.21-1.81 2H4v2h2.09c-.06.33-.09.66-.09 1v1H4v2h2v1c0 .34.03.67.09 1H4v2h2.81A5.99 5.99 0 0 0 15 20.18c.91-.52 1.67-1.28 2.19-2.18H20v-2h-2.09c.06-.33.09-.66.09-1v-1h2v-2h-2v-1c0-.34-.03-.67-.09-1H20zm-4 7a4 4 0 0 1-4 4a4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4a4 4 0 0 1 4 4zm-2-5v2h-4v-2zm-4 4h4v2h-4z"/></symbol>
+        <symbol id="ic-clipstudio" viewBox="0 0 48 48"><mask id="ic-clipstudio-m">
+    		<rect width="48" height="48" fill="#fff" />
+    		<g transform="translate(24 24) scale(0.95) translate(-24 -24)" fill="none" stroke="#000" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round">
+    			<path d="m26.652 42.5l-4.672-7.023l13.044-6.682c6.388-3.273 8.324-10.803 4.322-16.819S26.922 3.737 20.533 7.01l-10.6 5.43c-3.354 1.718-4.37 5.671-2.27 8.83c2.101 3.157 6.523 4.324 9.877 2.606l9.395-4.813" />
+    		</g>
+    	</mask>
+    	<rect width="48" height="48" rx="11" fill="currentColor" mask="url(#ic-clipstudio-m)" /></symbol>
+        <symbol id="ic-code-tags" viewBox="0 0 24 24"><path fill="currentColor" d="m14.6 16.6l4.6-4.6l-4.6-4.6L16 6l6 6l-6 6zm-5.2 0L4.8 12l4.6-4.6L8 6l-6 6l6 6z"/></symbol>
+        <symbol id="ic-cplusplus" viewBox="0 0 24 24"><path fill="currentColor" d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91s.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69s.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91M12 19.11c-3.92 0-7.109-3.19-7.109-7.11s3.19-7.11 7.11-7.11a7.13 7.13 0 0 1 6.156 3.553l-3.076 1.78a3.57 3.57 0 0 0-3.08-1.78A3.56 3.56 0 0 0 8.444 12A3.56 3.56 0 0 0 12 15.555a3.57 3.57 0 0 0 3.08-1.778l3.078 1.78A7.14 7.14 0 0 1 12 19.11m7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z"/></symbol>
+        <symbol id="ic-crosshairs" viewBox="0 0 24 24"><path fill="currentColor" d="M3.05 13H1v-2h2.05C3.5 6.83 6.83 3.5 11 3.05V1h2v2.05c4.17.45 7.5 3.78 7.95 7.95H23v2h-2.05c-.45 4.17-3.78 7.5-7.95 7.95V23h-2v-2.05C6.83 20.5 3.5 17.17 3.05 13M12 5a7 7 0 0 0-7 7a7 7 0 0 0 7 7a7 7 0 0 0 7-7a7 7 0 0 0-7-7"/></symbol>
+        <symbol id="ic-csharp" viewBox="0 0 24 24"><path fill="currentColor" d="M1.194 7.543v8.913c0 1.103.588 2.122 1.544 2.674l7.718 4.456a3.09 3.09 0 0 0 3.088 0l7.718-4.456a3.09 3.09 0 0 0 1.544-2.674V7.543a3.08 3.08 0 0 0-1.544-2.673L13.544.414a3.09 3.09 0 0 0-3.088 0L2.738 4.87a3.09 3.09 0 0 0-1.544 2.673m5.403 2.914v3.087a.77.77 0 0 0 .772.772a.773.773 0 0 0 .772-.772a.773.773 0 0 1 1.317-.546a.78.78 0 0 1 .226.546a2.314 2.314 0 1 1-4.631 0v-3.087c0-.615.244-1.203.679-1.637a2.31 2.31 0 0 1 3.274 0c.434.434.678 1.023.678 1.637a.77.77 0 0 1-.226.545a.767.767 0 0 1-1.091 0a.77.77 0 0 1-.226-.545a.77.77 0 0 0-.772-.772a.77.77 0 0 0-.772.772m12.35 3.087a.77.77 0 0 1-.772.772h-.772v.772a.773.773 0 0 1-1.544 0v-.772h-1.544v.772a.773.773 0 0 1-1.317.546a.78.78 0 0 1-.226-.546v-.772H12a.771.771 0 1 1 0-1.544h.772v-1.543H12a.77.77 0 1 1 0-1.544h.772v-.772a.773.773 0 0 1 1.317-.546a.78.78 0 0 1 .226.546v.772h1.544v-.772a.773.773 0 0 1 1.544 0v.772h.772a.772.772 0 0 1 0 1.544h-.772v1.543h.772a.776.776 0 0 1 .772.772m-3.088-2.315h-1.544v1.543h1.544z"/></symbol>
+        <symbol id="ic-cube-outline" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18s-.41-.06-.57-.18l-7.9-4.44A.99.99 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18s.41.06.57.18l7.9 4.44c.32.17.53.5.53.88zM12 4.15L6.04 7.5L12 10.85l5.96-3.35zM5 15.91l6 3.38v-6.71L5 9.21zm14 0v-6.7l-6 3.37v6.71z"/></symbol>
+        <symbol id="ic-design" viewBox="0 0 16 16"><path fill="currentColor" d="M15.825.12a.5.5 0 0 1 .132.584c-1.53 3.43-4.743 8.17-7.095 10.64a6.1 6.1 0 0 1-2.373 1.534c-.018.227-.06.538-.16.868c-.201.659-.667 1.479-1.708 1.74a8.1 8.1 0 0 1-3.078.132a4 4 0 0 1-.562-.135a1.4 1.4 0 0 1-.466-.247a.7.7 0 0 1-.204-.288a.62.62 0 0 1 .004-.443c.095-.245.316-.38.461-.452c.394-.197.625-.453.867-.826c.095-.144.184-.297.287-.472l.117-.198c.151-.255.326-.54.546-.848c.528-.739 1.201-.925 1.746-.896q.19.012.348.048c.062-.172.142-.38.238-.608c.261-.619.658-1.419 1.187-2.069c2.176-2.67 6.18-6.206 9.117-8.104a.5.5 0 0 1 .596.04"/></symbol>
+        <symbol id="ic-earth" viewBox="0 0 24 24"><path fill="currentColor" d="M17.9 17.39c-.26-.8-1.01-1.39-1.9-1.39h-1v-3a1 1 0 0 0-1-1H8v-2h2a1 1 0 0 0 1-1V7h2a2 2 0 0 0 2-2v-.41a7.984 7.984 0 0 1 2.9 12.8M11 19.93c-3.95-.49-7-3.85-7-7.93c0-.62.08-1.22.21-1.79L9 15v1a2 2 0 0 0 2 2m1-16A10 10 0 0 0 2 12a10 10 0 0 0 10 10a10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></symbol>
+        <symbol id="ic-file-search-outline" viewBox="0 0 24 24"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h7c-.41-.25-.8-.56-1.14-.9c-.33-.33-.61-.7-.86-1.1H6V4h7v5h5v1.18c.71.16 1.39.43 2 .82V8zm6.31 16.9c1.33-2.11.69-4.9-1.4-6.22c-2.11-1.33-4.91-.68-6.22 1.4c-1.34 2.11-.69 4.89 1.4 6.22c1.46.93 3.32.93 4.79.02L22 23.39L23.39 22zm-3.81.1a2.5 2.5 0 0 1-2.5-2.5a2.5 2.5 0 0 1 2.5-2.5a2.5 2.5 0 0 1 2.5 2.5a2.5 2.5 0 0 1-2.5 2.5"/></symbol>
+        <symbol id="ic-filmstrip" viewBox="0 0 24 24"><path fill="currentColor" d="M18 9h-2V7h2m0 6h-2v-2h2m0 6h-2v-2h2M8 9H6V7h2m0 6H6v-2h2m0 6H6v-2h2M18 3v2h-2V3H8v2H6V3H4v18h2v-2h2v2h8v-2h2v2h2V3z"/></symbol>
+        <symbol id="ic-html5" viewBox="0 0 24 24"><path fill="currentColor" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438zm7.031 9.75l-.232-2.718l10.059.003l.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426l-2.91.804l-2.955-.81l-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443l.744-8.157z"/></symbol>
+        <symbol id="ic-imgui" viewBox="0 0 32 32"><circle cx="20" cy="8" r="1" fill="currentColor"/><circle cx="23" cy="8" r="1" fill="currentColor"/><circle cx="26" cy="8" r="1" fill="currentColor"/><path fill="currentColor" d="M28 4H4a2 2 0 0 0-2 2v20a2 2 0 0 0 2 2h24a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2m0 2v4H4V6ZM4 12h6v14H4Zm8 14V12h16v14Z"/></symbol>
+        <symbol id="ic-magnify" viewBox="0 0 24 24"><path fill="currentColor" d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5l-1.5 1.5l-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16A6.5 6.5 0 0 1 3 9.5A6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14S14 12 14 9.5S12 5 9.5 5"/></symbol>
+        <symbol id="ic-movie-open-outline" viewBox="0 0 24 24"><path fill="currentColor" d="m20.84 2.18l-3.93.78l2.74 3.54l1.97-.4zm-6.87 1.36L12 3.93l2.75 3.53l1.96-.39zm-4.9.96l-1.97.41l2.75 3.53l1.96-.39zm-4.91 1l-.98.19a1.995 1.995 0 0 0-1.57 2.35L2 10l4.9-.97zM20 12v8H4v-8zm2-2H2v10a2 2 0 0 0 2 2h16c1.11 0 2-.89 2-2z"/></symbol>
+        <symbol id="ic-nasm" viewBox="0 0 128 128"><path fill="currentColor" d="M115.225 0c-7.059 0-12.778 5.722-12.778 12.777c0 2.481.718 4.788 1.942 6.748l-8.135 8.135c-10.22-9.249-23.77-14.883-38.64-14.883C25.795 12.777 0 38.572 0 70.39S25.796 128 57.613 128c31.818 0 57.612-25.793 57.612-57.611c0-14.87-5.636-28.422-14.885-38.643l8.137-8.135a12.7 12.7 0 0 0 6.748 1.944c7.054 0 12.775-5.722 12.775-12.778C128 5.722 122.28 0 115.225 0M42.637 61.084q2.678 0 4.304.498q1.627.497 2.49 1.416q.861.918 1.13 2.258c.178.892.267 1.916.267 3.064v6.043q-.002.614.057.957q.055.346.209.52a.84.84 0 0 0 .422.246q.269.078.728.113q.496.04.649.174q.153.135.152.479v2.45q0 .764-1.11.993a9.8 9.8 0 0 1-2.37.271q-1.417 0-2.489-.478q-1.07-.48-1.453-2.01l-.08-.037a9.3 9.3 0 0 1-1.645 1.186q-.881.496-1.8.822a10 10 0 0 1-1.797.457q-.881.132-1.608.133q-1.685 0-2.738-.477q-1.051-.477-1.623-1.242a4.4 4.4 0 0 1-.785-1.781a10.3 10.3 0 0 1-.211-2.125q-.04-1.76.478-2.987q.517-1.224 1.473-1.97q.956-.745 2.334-1.069q1.379-.327 3.065-.328h4.398v-.611q0-.613-.133-1.033a1.36 1.36 0 0 0-.498-.692q-.363-.266-1.012-.4q-.652-.134-1.724-.133q-.422 0-1.051.04q-.63.038-1.32.077q-.69.038-1.38.113q-.688.076-1.263.114q-.804.075-1.053 0q-.248-.078-.4-.653l-.422-1.986q-.076-.496.135-.822q.21-.326 1.092-.672q.649-.23 1.51-.4a25 25 0 0 1 1.761-.288q.899-.115 1.78-.173a24 24 0 0 1 1.53-.057zm19.597.004q.651 0 1.438.057q.783.057 1.586.152q.804.098 1.55.252a9 9 0 0 1 1.356.387c.51.179.89.367 1.13.56q.365.29.173 1.024l-.42 1.966q-.152.537-.324.653t-.825.039q-.649-.078-1.414-.174a31 31 0 0 0-1.513-.152a83 83 0 0 0-1.397-.094a20 20 0 0 0-1.11-.041q-1.455-.038-1.82.324c-.242.24-.359.57-.359.977c0 .483.22.791.67.931q.674.211 1.711.4a35 35 0 0 1 2.844.48q1.344.284 2.361.933a4.9 4.9 0 0 1 1.633 1.738q.612 1.088.611 2.883c-.001 1.795-.235 2.195-.707 2.996a5.5 5.5 0 0 1-1.894 1.928q-1.187.724-2.696 1.048a15 15 0 0 1-3.16.325q-.687 0-1.49-.057a25 25 0 0 1-3.197-.437a11 11 0 0 1-1.32-.342q-.958-.34-1.223-.701q-.269-.36-.076-1.12l.418-1.824q.115-.533.347-.646q.228-.115.877 0q1.34.23 2.91.363q1.57.134 2.563.133q1.453 0 2.068-.326q.612-.326.611-1.094q0-.844-.459-1.131t-1.683-.441a40 40 0 0 1-2.93-.536c-.905-.204-1.702-.515-2.39-.925a4.5 4.5 0 0 1-1.627-1.647q-.593-1.036-.592-2.724q-.002-1.535.588-2.688a5.46 5.46 0 0 1 1.617-1.916q1.027-.766 2.455-1.15q1.425-.384 3.11-.383zm-37.093.035q2.028.002 3.193.672q1.168.671 1.744 1.762a6.6 6.6 0 0 1 .71 2.427q.134 1.34.132 2.68v10.87q.002.305-.133.554c-.09.166-.31.248-.668.248H25.91q-.842-.001-.842-.805q-.002-2.525.016-5.011q.02-2.488.021-5.014q-.002-1.608-.558-2.276q-.555-.67-1.777-.671q-.92 0-1.99.441a28 28 0 0 1-1.762.668v11.865q0 .305-.133.555q-.136.249-.672.248h-4.17q-.496 0-.668-.211q-.173-.209-.174-.592V62.311q0-.383.174-.612q.172-.23.668-.23h4.17q.537.002.672.27q.134.267.133.572v.918q.038 0 .056.019q.02.02.057.02q1.264-.956 2.947-1.55c1.122-.394 2.144-.595 3.063-.595m58.832 0q1.72 0 3.023.633a3.95 3.95 0 0 1 1.914 1.97a12.8 12.8 0 0 1 3.04-1.857c1.134-.497 2.28-.746 3.427-.746q2.029 0 3.158.668q1.128.672 1.684 1.744q.555 1.07.67 2.408q.114 1.34.115 2.68v10.908a1.13 1.13 0 0 1-.135.557q-.135.248-.63.248h-4.21q-.499 0-.672-.211c-.114-.139-.17-.34-.17-.594V69.465q-.001-1.76-.539-2.334q-.533-.573-1.605-.572q-.688.001-1.684.365a14 14 0 0 0-1.72.744v11.863q0 .306-.135.557q-.134.25-.67.248h-4.211c-.308 0-.515-.07-.63-.211c-.115-.139-.175-.34-.175-.594v-10.18q.002-1.607-.517-2.2q-.522-.594-1.56-.592q-.695-.001-1.677.343a14 14 0 0 0-1.794.766v11.863q0 .305-.153.555q-.15.25-.681.25h-4.184c-.306 0-.512-.07-.627-.211c-.115-.139-.17-.34-.17-.594v-17.22q-.001-.383.17-.612c.115-.153.321-.23.627-.23h4.184q.53 0 .681.265q.153.27.153.577v.877l.078.04a9.7 9.7 0 0 1 2.677-1.55a8.2 8.2 0 0 1 2.948-.555M41.527 72.375q-1.072 0-1.683.498q-.615.498-.615 1.838q0 .88.363 1.223q.365.344 1.361.345q.879.001 2.047-.42q1.168-.418 1.97-.918v-2.566z"/></symbol>
+        <symbol id="ic-opengl" viewBox="0 0 24 24"><path fill="currentColor" d="M3.607 13.88c1.32 1.197 3.862 2.008 6.781 2.008c2.375 0 4.503-.481 5.923-1.325c-1.555 1.413-4.328 2.41-7.495 2.41C3.947 16.972 0 14.745 0 11.999s3.948-4.973 8.818-4.972c3.179.001 5.96 1.001 7.511 2.425c-1.421-.85-3.558-1.34-5.941-1.34c-2.828 0-5.303.761-6.655 1.897l.028-.013a2.1 2.1 0 0 1 .885-.179q.504 0 .885.179q.38.18.635.48q.256.301.383.691q.129.39.128.812q0 .423-.128.813q-.127.39-.383.691q-.255.3-.635.477a2.1 2.1 0 0 1-.885.176a2.1 2.1 0 0 1-.885-.176a2 2 0 0 1-.154-.08m-.347-1.283q.084.304.262.547c.178.243.271.292.458.391q.279.147.666.147t.666-.147q.28-.148.458-.391c.178-.243.206-.344.261-.547a2.3 2.3 0 0 0 0-1.232q-.082-.304-.261-.547c-.179-.243-.272-.293-.458-.391s-.408-.148-.666-.148s-.48.05-.666.148q-.28.148-.458.391a1.3 1.3 0 0 0-.262.547a2.33 2.33 0 0 0 0 1.232m4.254-1.183v.356h.009a.65.65 0 0 1 .344-.318a1.3 1.3 0 0 1 .515-.099q.313 0 .544.112q.232.111.385.302q.154.191.232.441q.078.249.078.529c0 .28-.025.363-.075.529a1.2 1.2 0 0 1-.229.435a1.1 1.1 0 0 1-.386.293a1.3 1.3 0 0 1-.539.107q-.099 0-.221-.02a1.3 1.3 0 0 1-.242-.067a1 1 0 0 1-.227-.125a.7.7 0 0 1-.179-.196h-.009v1.359h-.446v-3.638zm1.585.936a1 1 0 0 0-.151-.313a.7.7 0 0 0-.26-.219a.8.8 0 0 0-.371-.081a.8.8 0 0 0-.379.086a.8.8 0 0 0-.255.226a1 1 0 0 0-.143.318a1.5 1.5 0 0 0 .003.735q.046.181.148.319a.76.76 0 0 0 .262.221q.162.084.39.084t.382-.087a.7.7 0 0 0 .246-.229a1 1 0 0 0 .135-.325q.042-.183.042-.377a1.3 1.3 0 0 0-.049-.358m2.799 1.527q-.302.224-.761.224q-.324 0-.561-.102a1.1 1.1 0 0 1-.642-.723a2 2 0 0 1-.091-.554q0-.3.094-.55q.093-.25.263-.433c.17-.183.248-.217.402-.285q.232-.1.51-.101q.36 0 .598.145q.237.145.381.37q.144.224.198.489t.045.505h-2.018q-.006.172.041.328a.75.75 0 0 0 .151.274a.75.75 0 0 0 .266.191a.9.9 0 0 0 .38.071a.8.8 0 0 0 .461-.128q.179-.127.237-.387h.438q-.089.442-.392.666m-.108-1.688a.7.7 0 0 0-.161-.237a.8.8 0 0 0-.239-.157a.8.8 0 0 0-.304-.059a.8.8 0 0 0-.31.059a.7.7 0 0 0-.237.16a.8.8 0 0 0-.156.236a.9.9 0 0 0-.067.287h1.545a.9.9 0 0 0-.071-.289m1.259-.775v.418h.009q.277-.48.88-.479q.267 0 .445.071c.178.071.215.114.288.199a.7.7 0 0 1 .155.303q.044.176.044.39v1.733h-.446v-1.783q0-.244-.147-.387a.55.55 0 0 0-.402-.143a.9.9 0 0 0-.353.062a.65.65 0 0 0-.248.173a.8.8 0 0 0-.149.262q-.05.15-.049.328v1.487h-.447v-2.634zm4.908 2.606a1.6 1.6 0 0 1-.611.125q-.486 0-.875-.166c-.389-.166-.477-.262-.655-.456a2 2 0 0 1-.409-.682a2.5 2.5 0 0 1-.142-.844q0-.465.142-.862a2.1 2.1 0 0 1 .408-.694q.266-.296.654-.464q.388-.17.875-.169q.325 0 .631.096q.305.096.551.282q.247.187.406.459q.16.273.196.626h-.889q-.083-.347-.32-.521a.95.95 0 0 0-.575-.174q-.315 0-.534.119a.8.8 0 0 0-.356.319q-.136.201-.198.456q-.063.255-.063.528q0 .262.063.508q.062.247.199.444a1 1 0 0 0 .356.316q.219.12.534.119q.463 0 .715-.228q.253-.228.294-.661h-.936v-.681h1.776v2.237h-.591l-.095-.47a1.4 1.4 0 0 1-.551.438m2.746-4.107v3.368h2.063v.768h-2.992V9.913zM24 13.667q0 .104-.052.194a.39.39 0 0 1-.336.194a.39.39 0 0 1-.336-.194a.4.4 0 0 1-.052-.194a.39.39 0 0 1 .194-.336a.4.4 0 0 1 .194-.052a.39.39 0 0 1 .336.194q.052.09.052.194m-.075 0a.3.3 0 0 0-.092-.221a.3.3 0 0 0-.221-.092a.3.3 0 0 0-.221.092a.3.3 0 0 0-.092.221q0 .13.092.221c.092.091.135.092.221.092s.16-.031.221-.092a.3.3 0 0 0 .092-.221m-.489-.207h.186q.078 0 .114.032a.11.11 0 0 1 .035.085q0 .04-.027.072a.16.16 0 0 1-.085.044a.1.1 0 0 1 .035.019q.017.015.033.042l.067.12h-.122a1 1 0 0 0-.079-.141q-.021-.023-.041-.023l-.013.001v.163h-.103zm.103.176h.045q.045 0 .063-.015a.05.05 0 0 0 .018-.037a.05.05 0 0 0-.017-.038q-.018-.014-.06-.014h-.049z"/></symbol>
+        <symbol id="ic-palette" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 12a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 17.5 9a1.5 1.5 0 0 1 1.5 1.5a1.5 1.5 0 0 1-1.5 1.5m-3-4A1.5 1.5 0 0 1 13 6.5A1.5 1.5 0 0 1 14.5 5A1.5 1.5 0 0 1 16 6.5A1.5 1.5 0 0 1 14.5 8m-5 0A1.5 1.5 0 0 1 8 6.5A1.5 1.5 0 0 1 9.5 5A1.5 1.5 0 0 1 11 6.5A1.5 1.5 0 0 1 9.5 8m-3 4A1.5 1.5 0 0 1 5 10.5A1.5 1.5 0 0 1 6.5 9A1.5 1.5 0 0 1 8 10.5A1.5 1.5 0 0 1 6.5 12M12 3a9 9 0 0 0-9 9a9 9 0 0 0 9 9a1.5 1.5 0 0 0 1.5-1.5c0-.39-.15-.74-.39-1c-.23-.27-.38-.62-.38-1a1.5 1.5 0 0 1 1.5-1.5H16a5 5 0 0 0 5-5c0-4.42-4.03-8-9-8"/></symbol>
+        <symbol id="ic-python" viewBox="0 0 24 24"><path fill="currentColor" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903c-.526 2.181-.549 3.542 0 5.82c.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095c0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91c1.813.532 3.55.628 5.72 0c1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903c.598-1.793.573-3.518 0-5.819c-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094c-.592 0-1.075-.49-1.075-1.094c0-.601.483-1.088 1.075-1.088"/></symbol>
+        <symbol id="ic-shape-outline" viewBox="0 0 24 24"><path fill="currentColor" d="M11 13.5v8H3v-8zm-2 2H5v4h4zM12 2l5.5 9h-11zm0 3.86L10.08 9h3.84zM17.5 13c2.5 0 4.5 2 4.5 4.5S20 22 17.5 22S13 20 13 17.5s2-4.5 4.5-4.5m0 2a2.5 2.5 0 0 0-2.5 2.5a2.5 2.5 0 0 0 2.5 2.5a2.5 2.5 0 0 0 2.5-2.5a2.5 2.5 0 0 0-2.5-2.5"/></symbol>
+        <symbol id="ic-unity" viewBox="0 0 24 24"><path fill="currentColor" d="m12.929 4.294l3.8 2.193c.136.077.141.29 0 .367l-4.515 2.608a.42.42 0 0 1-.425 0L7.274 6.854c-.139-.074-.141-.293 0-.367l3.797-2.193V0L1.376 5.598v11.195l3.718-2.146v-4.385c-.003-.157.18-.269.317-.184l4.515 2.607a.43.43 0 0 1 .214.368v5.213c.002.156-.181.268-.318.184l-3.8-2.193l-3.717 2.145L12 24l9.695-5.598l-3.717-2.145l-3.8 2.192c-.134.082-.323-.024-.318-.183v-5.213c0-.156.087-.296.214-.368l4.515-2.607c.134-.082.322.022.318.184v4.385l3.717 2.146V5.598L12.93 0Z"/></symbol>
+        <symbol id="ic-windows" viewBox="0 0 24 24"><path fill="currentColor" d="M0 0h11.377v11.372H0Zm12.623 0H24v11.372H12.623ZM0 12.623h11.377V24H0Zm12.623 0H24V24H12.623"/></symbol>
+      </svg>
+    <script>document.body.classList.remove('no-js');setTimeout(function(){if(!window.__ZAZARY_BOOTED){var p=document.getElementById('preloader');if(p){p.classList.add('is-done');p.setAttribute('aria-busy','false');}document.body.classList.add('no-js','hero-ready');document.body.dataset.state='ready';}},4000);</script><a class="skip-link" href="#main" data-i18n="a11y.skip">skip to content</a><div id="preloader" role="status" aria-live="polite" aria-busy="true">
+      <div class="preloader-particles" id="particles" aria-hidden="true"><i class="particle"></i><i class="particle"></i><i class="particle"></i> <i class="particle"></i><i class="particle"></i><i class="particle"></i></div>
+      <div class="preloader-content">
+        <div class="preloader-kanji" aria-hidden="true">鬼</div>
+        <p class="preloader-kicker" data-i18n="preloader.kicker">Zazary Realm</p>
+        <div class="preloader-text">ZAZARY</div>
+        <div class="preloader-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="loading progress" data-i18n-aria="preloader.progress"><i id="preloaderProgress"></i></div>
+        <p class="preloader-status" id="preloaderStatus" data-i18n="preloader.status">loading</p><button type="button" class="preloader-skip" id="preloaderSkip"><span class="skip-bracket" aria-hidden="true">[</span><span class="skip-text" data-i18n="preloader.skip">skip</span><span class="skip-bracket" aria-hidden="true">]</span></button></div>
+    </div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true">
+    </div>
+    <div class="chrome-right" role="region" aria-label="settings" data-i18n-aria="a11y.settings">
+      <div class="chrome-pill"><button type="button" class="chrome-fx" id="fxOpen" aria-pressed="false" title="effects" data-i18n-title="a11y.fxTitle"><span class="fx-dot" id="fxDot" aria-hidden="true"></span> <span class="chrome-fx-label">FX</span></button> <span class="chrome-divider" aria-hidden="true"></span><div class="lang-toggle" role="group" aria-label="language" data-i18n-aria="a11y.language"><input type="checkbox" id="langSwitch" aria-label="switch language" data-i18n-aria="a11y.switchLanguage"> <span class="slider" aria-hidden="true"></span> <label for="langSwitch" data-lang-label="en" class="lang-label">EN</label> <label for="langSwitch" data-lang-label="ru" class="lang-label">RU</label> <label for="langSwitch" data-lang-label="ja" class="lang-label">日</label> <label for="langSwitch" data-lang-label="zh" class="lang-label">中</label></div>
+      </div>
+    </div>
+    <div class="parallax-bg" id="parallaxBg" aria-hidden="true">
+    </div>
+    <div class="sakura-container" id="sakuraContainer" aria-hidden="true">
+    </div>
+    <div class="scroll-indicator" id="scrollIndicator" aria-hidden="true">↓</div>
+    <div class="side-rail side-rail-left" aria-hidden="true">
+      <div class="side-rail-line">
+      </div>
+      <div class="side-rail-kanji">画<br>剣<br>道</div>
+      <div class="side-rail-text">art</div>
+    </div>
+    <div class="side-rail side-rail-right" aria-hidden="true">
+      <div class="side-rail-line">
+      </div>
+      <div class="side-rail-kanji">界<br>術<br>光</div>
+      <div class="side-rail-text">code</div>
+    </div><button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="menu" data-i18n-aria="a11y.menu"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span></button><nav id="mainNav" aria-label="primary" data-i18n-aria="a11y.primaryNav"><a class="logo" href="#hero"><i aria-hidden="true">⛩</i>ZazaryRealm</a> <span class="nav-split" aria-hidden="true"></span><div class="nav-links" id="navLinks"><a href="#portfolio" class="nav-item" data-nav="works" data-i18n="nav.works">works</a> <a href="#about" class="nav-item" data-nav="about" data-i18n="nav.about">about</a> <a href="#faq" class="nav-item" data-nav="faq" data-i18n="nav.faq">faq</a> <a href="#pricing" class="nav-item" data-nav="price" data-i18n="nav.price">price</a> <a href="#contact" class="nav-item" data-nav="contact" data-i18n="nav.contact">contact</a></div>
+    </nav>
+    <div class="mobile-nav-pill" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="mobile navigation" data-i18n-aria="a11y.mobileNav" aria-hidden="true" inert tabindex="-1">
+      <div class="mnp-top"><a class="mnp-logo" href="#hero"><i aria-hidden="true">⛩</i>ZazaryRealm</a> <button type="button" class="mnp-close" id="mobileNavClose" aria-label="close" data-i18n-aria="a11y.close"><i class="icon fa-solid fa-xmark" aria-hidden="true"></i></button></div>
+      <p class="mnp-label" data-i18n="a11y.navigation">navigation</p>
+      <div class="mnp-links">
+        <div class="mnp-row"><a href="#portfolio" class="mnp-item" data-nav="works" data-i18n="nav.works">works</a> <a href="#about" class="mnp-item" data-nav="about" data-i18n="nav.about">about</a> <a href="#faq" class="mnp-item" data-nav="faq" data-i18n="nav.faq">faq</a></div>
+        <div class="mnp-divider" aria-hidden="true">
+        </div>
+        <div class="mnp-row"><a href="#pricing" class="mnp-item" data-nav="price" data-i18n="nav.price">price</a> <a href="#contact" class="mnp-item" data-nav="contact" data-i18n="nav.contact">contact</a></div>
+      </div>
+      <p class="mnp-label" data-i18n="a11y.settings">settings</p>
+      <div class="mnp-chrome"><button type="button" class="mnp-fx" id="mnpFx" aria-pressed="false" title="effects" data-i18n-title="a11y.fxTitle"><span class="mnp-fx-dot" aria-hidden="true"></span> <span class="mnp-fx-label">FX</span></button><div class="mnp-lang" role="group" aria-label="language" data-i18n-aria="a11y.language"><button type="button" class="mnp-lang-btn" data-lang="en" aria-pressed="true">EN</button> <button type="button" class="mnp-lang-btn" data-lang="ru" aria-pressed="false">RU</button> <button type="button" class="mnp-lang-btn" data-lang="ja" aria-pressed="false">日</button> <button type="button" class="mnp-lang-btn" data-lang="zh" aria-pressed="false">中</button></div>
+      </div>
+    </div>
+    <div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop" aria-hidden="true">
+    </div>
+    <main id="main" tabindex="-1">
+      <section id="hero" class="hero">
+        <div class="hero-bg" id="heroBg" aria-hidden="true">
+          <picture class="hero-static" id="heroStatic"><source media="(max-width: 640px) and (orientation: portrait) and (min-aspect-ratio: 1/2)" srcset="images/hero-static-mobile-short-810.webp?v=20261113b 810w, images/hero-static-mobile-short.webp?v=20261113b 1080w" sizes="100vw"><source media="(max-width: 640px) and (orientation: portrait)" srcset="images/hero-static-mobile-tall-810.webp?v=20261113b 810w, images/hero-static-mobile.webp?v=20261113b 1080w" sizes="100vw"><img id="heroPosterImage" src="images/hero-static-desktop.webp?v=20261113b" alt="" width="1600" height="900" loading="eager" decoding="async" fetchpriority="high"></picture>
+          <video class="hero-mobile-video" id="heroMobileVideo" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true"><source data-src="video/hero-mobile.mp4?v=20261113b" type="video/mp4"></video>
+          <div class="hero-video-stack" id="heroVideoStack">
+            <video class="bg-video video-layer-1 parallax-video" muted loop playsinline preload="none" width="1600" height="900" aria-hidden="true" disablepictureinpicture disableremoteplayback><source data-src="video/BACK.webm?v=20261113b" type="video/webm"></video>
+            <video class="bg-video video-layer-2 parallax-video" muted loop playsinline preload="none" width="2048" height="1152" aria-hidden="true" disablepictureinpicture disableremoteplayback><source data-src="video/AVERAGE.webm?v=20261113b" type="video/webm"></video>
+            <video class="bg-video video-layer-3 parallax-video" muted loop playsinline preload="none" width="2048" height="1152" aria-hidden="true" disablepictureinpicture disableremoteplayback><source data-src="video/FRONT.webm?v=20261113b" type="video/webm"></video>
+          </div>
+        </div>
+        <div class="hero-identity" id="heroIdentity">
+          <p class="hero-kicker" data-i18n="hero.kicker">Zazary Realm</p>
+          <h1>ZAZARY<em aria-hidden="true">鬼</em></h1>
+          <div class="hero-rule" aria-hidden="true">
+          </div>
+          <p class="hero-tag" id="heroTag" data-i18n="hero.tag">developer · artist · technical director</p><a class="hero-cta" href="#portfolio" data-ctaworks data-i18n="hero.cta"><span class="hero-cta-bracket" aria-hidden="true">[</span> <span class="hero-cta-text">EXPLORE WORKS</span> <span class="hero-cta-bracket" aria-hidden="true">]</span> <span class="hero-cta-ghost" aria-hidden="true">EXPLORE WORKS</span></a></div>
+      </section>
+      <section id="portfolio" aria-labelledby="portfolio-title">
+        <div class="panel wide">
+          <div class="floating-elements" aria-hidden="true">
+            <div class="floating-element">作</div>
+            <div class="floating-element">品</div>
+            <div class="floating-element">美</div>
+            <div class="floating-element">構</div>
+          </div>
+          <div class="section-kicker">01</div>
+          <h2 class="is-title" id="portfolio-title" data-i18n="titles.portfolio" data-kanji="作">portfolio</h2>
+          <p class="section-lead" id="portfolioLead" data-i18n="portfolio.lead">ready work first. click a piece to open it large with the write-up.</p>
+          <div class="folio-toolbar">
+            <p class="folio-stats" id="folioStats" data-i18n="portfolio.stats">8 live · 2025-2026 archive</p>
+            <div class="filters" id="portfolioFilters" role="group" aria-label="portfolio categories" data-i18n-aria="a11y.categories"><button type="button" class="filter-btn is-on" data-filter="all" aria-pressed="true" data-i18n="filters.all">all</button> <button type="button" class="filter-btn" data-filter="gfx" aria-pressed="false" data-i18n="filters.gfx">GFX</button> <button type="button" class="filter-btn" data-filter="animation" aria-pressed="false" data-i18n="filters.animation">animation</button> <button type="button" class="filter-btn" data-filter="three" aria-pressed="false" data-i18n="filters.three">3D</button> <button type="button" class="filter-btn" data-filter="utilities" aria-pressed="false" data-i18n="filters.utilities">utilities</button></div>
+          </div>
+          <div class="folio-block" id="folioLiveBlock">
+            <h3 class="subhead" data-i18n="titles.ready">ready</h3>
+            <div class="portfolio-grid" id="portfolioGrid">
+              <article class="portfolio-card is-featured is-live" data-cat="animation" data-project="flourite" id="card-flourite">
+                <div class="portfolio-visual">
+                  <video class="folio-video" muted loop playsinline preload="none" data-poster="portfolio/thumbs/flourite-poster-640.webp" width="1600" height="2176" aria-hidden="true"><source data-src="portfolio/sfrayss_1.webm" type="video/webm"></video><span class="folio-view" aria-hidden="true" data-i18n="portfolio.view">view</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.flourite.tag">Animation</span><h3 data-ptitle data-i18n="projects.flourite.title">Flourite</h3><time class="folio-date" datetime="2026-05"><span class="folio-date-label" data-i18n="portfolio.created">created</span><span class="folio-date-sep" aria-hidden="true">·</span><span data-i18n="projects.flourite.published">May 2026</span></time><p data-pdesc data-i18n="projects.flourite.desc">flourite from arknights: endfield as a detailed steam loop, with the illustration moving over a painted field.</p><span class="folio-status is-live" data-pstatus="live"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusLive">live</span></span> <button type="button" class="folio-hit" data-open="flourite" aria-label="Open Flourite"></button></div>
+              </article>
+              <article class="portfolio-card is-live" data-cat="gfx" data-project="makima" id="card-makima">
+                <div class="portfolio-visual"><img class="folio-photo" src="portfolio/thumbs/makima-400.webp" srcset="portfolio/thumbs/makima-400.webp 400w, portfolio/thumbs/makima-520.webp 520w, portfolio/thumbs/makima-640.webp 640w, portfolio/thumbs/makima-960.webp 960w" sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" data-src="portfolio/thumbs/makima-400.webp" data-srcset="portfolio/thumbs/makima-400.webp 400w, portfolio/thumbs/makima-520.webp 520w, portfolio/thumbs/makima-640.webp 640w, portfolio/thumbs/makima-960.webp 960w" data-sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" width="2048" height="2048" alt="Makima Avatar GFX" loading="lazy" decoding="async" fetchpriority="low"> <span class="folio-view" aria-hidden="true" data-i18n="portfolio.view">view</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.makima.tag">GFX</span><h3 data-ptitle data-i18n="projects.makima.title">Makima Avatar GFX</h3><time class="folio-date" datetime="2026-09"><span class="folio-date-label" data-i18n="portfolio.created">created</span><span class="folio-date-sep" aria-hidden="true">·</span><span data-i18n="projects.makima.published">September 2026</span></time><p data-pdesc data-i18n="projects.makima.desc">aggressive red anime gfx cover: strong character presence, high-contrast fx, layered compositing.</p><span class="folio-status is-live" data-pstatus="live"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusLive">live</span></span> <button type="button" class="folio-hit" data-open="makima" aria-label="Open Makima Avatar GFX"></button></div>
+              </article><article class="portfolio-card is-live" data-cat="gfx" data-project="gojobot" id="card-gojobot">
+                <div class="portfolio-visual"><img class="folio-photo" src="portfolio/thumbs/gojobot-400.webp" srcset="portfolio/thumbs/gojobot-400.webp 400w, portfolio/thumbs/gojobot-520.webp 520w, portfolio/thumbs/gojobot-640.webp 640w, portfolio/thumbs/gojobot-960.webp 960w" sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" data-src="portfolio/thumbs/gojobot-400.webp" data-srcset="portfolio/thumbs/gojobot-400.webp 400w, portfolio/thumbs/gojobot-520.webp 520w, portfolio/thumbs/gojobot-640.webp 640w, portfolio/thumbs/gojobot-960.webp 960w" data-sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" width="2048" height="2048" alt="Gojo Bot Avatar" loading="lazy" decoding="async" fetchpriority="low"> <span class="folio-view" aria-hidden="true" data-i18n="portfolio.view">view</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.gojobot.tag">GFX / BOT</span><h3 data-ptitle data-i18n="projects.gojobot.title">Gojo Bot Avatar</h3><time class="folio-date" datetime="2026-09"><span class="folio-date-label" data-i18n="portfolio.created">created</span><span class="folio-date-sep" aria-hidden="true">·</span><span data-i18n="projects.gojobot.published">November 2026</span></time><p data-pdesc data-i18n="projects.gojobot.desc">black-and-white manga avatar for the studio's commission bot, ink contrast over a deep blue cosmos.</p><span class="folio-status is-live" data-pstatus="live"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusLive">live</span></span> <button type="button" class="folio-hit" data-open="gojobot" aria-label="Open Gojo Bot Avatar"></button></div>
+              </article>
+              <article class="portfolio-card is-live" data-cat="gfx" data-project="toji" id="card-toji">
+                <div class="portfolio-visual"><img class="folio-photo" src="portfolio/thumbs/toji-400.webp" srcset="portfolio/thumbs/toji-400.webp 400w, portfolio/thumbs/toji-520.webp 520w, portfolio/thumbs/toji-640.webp 640w, portfolio/thumbs/toji-960.webp 960w" sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" data-src="portfolio/thumbs/toji-400.webp" data-srcset="portfolio/thumbs/toji-400.webp 400w, portfolio/thumbs/toji-520.webp 520w, portfolio/thumbs/toji-640.webp 640w, portfolio/thumbs/toji-960.webp 960w" data-sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" width="1600" height="1600" alt="Toji Avatar GFX" loading="lazy" decoding="async" fetchpriority="low"> <span class="folio-view" aria-hidden="true" data-i18n="portfolio.view">view</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.toji.tag">GFX</span><h3 data-ptitle data-i18n="projects.toji.title">Toji Avatar GFX</h3><time class="folio-date" datetime="2025-12"><span class="folio-date-label" data-i18n="portfolio.created">created</span><span class="folio-date-sep" aria-hidden="true">·</span><span data-i18n="projects.toji.published">December 2025</span></time><p data-pdesc data-i18n="projects.toji.desc">Personal social avatar - cold-blue neon character composition.</p><span class="folio-status is-live" data-pstatus="live"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusLive">live</span></span> <button type="button" class="folio-hit" data-open="toji" aria-label="Open Toji Avatar GFX"></button></div>
+              </article>
+              <article class="portfolio-card is-live" data-cat="gfx" data-project="greenvert" id="card-greenvert">
+                <div class="portfolio-visual"><img class="folio-photo" src="portfolio/thumbs/backgroundPfone3-400.webp" srcset="portfolio/thumbs/backgroundPfone3-400.webp 400w, portfolio/thumbs/backgroundPfone3-520.webp 520w, portfolio/thumbs/backgroundPfone3-640.webp 640w, portfolio/thumbs/backgroundPfone3-960.webp 960w" sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" data-src="portfolio/thumbs/backgroundPfone3-400.webp" data-srcset="portfolio/thumbs/backgroundPfone3-400.webp 400w, portfolio/thumbs/backgroundPfone3-520.webp 520w, portfolio/thumbs/backgroundPfone3-640.webp 640w, portfolio/thumbs/backgroundPfone3-960.webp 960w" data-sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" width="1600" height="2844" alt="Zani Avatar GFX" loading="lazy" decoding="async" fetchpriority="low"> <span class="folio-view" aria-hidden="true" data-i18n="portfolio.view">view</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.greenvert.tag">GFX</span><h3 data-ptitle data-i18n="projects.greenvert.title">Zani Avatar GFX</h3><time class="folio-date" datetime="2025-12"><span class="folio-date-label" data-i18n="portfolio.created">created</span><span class="folio-date-sep" aria-hidden="true">·</span><span data-i18n="projects.greenvert.published">December 2025</span></time><p data-pdesc data-i18n="projects.greenvert.desc">Vertical character poster - toxic green atmosphere.</p><span class="folio-status is-live" data-pstatus="live"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusLive">live</span></span> <button type="button" class="folio-hit" data-open="greenvert" aria-label="Open Zani Avatar GFX"></button></div>
+              </article>
+              <article class="portfolio-card is-live" data-cat="gfx" data-project="banner" id="card-banner">
+                <div class="portfolio-visual"><img class="folio-photo" src="portfolio/thumbs/banner-400.webp" srcset="portfolio/thumbs/banner-400.webp 400w, portfolio/thumbs/banner-520.webp 520w, portfolio/thumbs/banner-640.webp 640w, portfolio/thumbs/banner-960.webp 960w" sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" data-src="portfolio/thumbs/banner-400.webp" data-srcset="portfolio/thumbs/banner-400.webp 400w, portfolio/thumbs/banner-520.webp 520w, portfolio/thumbs/banner-640.webp 640w, portfolio/thumbs/banner-960.webp 960w" data-sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" width="1600" height="640" alt="Gabimaru Banner GFX" loading="lazy" decoding="async" fetchpriority="low"> <span class="folio-view" aria-hidden="true" data-i18n="portfolio.view">view</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.banner.tag">GFX</span><h3 data-ptitle data-i18n="projects.banner.title">Gabimaru Banner GFX</h3><time class="folio-date" datetime="2025-08"><span class="folio-date-label" data-i18n="portfolio.created">created</span><span class="folio-date-sep" aria-hidden="true">·</span><span data-i18n="projects.banner.published">August 2025</span></time><p data-pdesc data-i18n="projects.banner.desc">Wide tech / cyber banner with character and custom typography.</p><span class="folio-status is-live" data-pstatus="live"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusLive">live</span></span> <button type="button" class="folio-hit" data-open="banner" aria-label="Open Gabimaru Banner GFX"></button></div>
+              </article>
+              <article class="portfolio-card is-live" data-cat="gfx" data-project="benim" id="card-benim">
+                <div class="portfolio-visual"><img class="folio-photo" src="portfolio/thumbs/benim-400.webp" srcset="portfolio/thumbs/benim-400.webp 400w, portfolio/thumbs/benim-520.webp 520w, portfolio/thumbs/benim-640.webp 640w, portfolio/thumbs/benim-960.webp 960w" sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" data-src="portfolio/thumbs/benim-400.webp" data-srcset="portfolio/thumbs/benim-400.webp 400w, portfolio/thumbs/benim-520.webp 520w, portfolio/thumbs/benim-640.webp 640w, portfolio/thumbs/benim-960.webp 960w" data-sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" width="1600" height="1600" alt="Benimaru Avatar GFX" loading="lazy" decoding="async" fetchpriority="low"> <span class="folio-view" aria-hidden="true" data-i18n="portfolio.view">view</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.benim.tag">GFX</span><h3 data-ptitle data-i18n="projects.benim.title">Benimaru Avatar GFX</h3><time class="folio-date" datetime="2026-03"><span class="folio-date-label" data-i18n="portfolio.created">created</span><span class="folio-date-sep" aria-hidden="true">·</span><span data-i18n="projects.benim.published">March 2026</span></time><p data-pdesc data-i18n="projects.benim.desc">Blue energy character composition.</p><span class="folio-status is-live" data-pstatus="live"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusLive">live</span></span> <button type="button" class="folio-hit" data-open="benim" aria-label="Open Benimaru Avatar GFX"></button></div>
+              </article>
+              <article class="portfolio-card is-live" data-cat="gfx" data-project="gojo" id="card-gojo">
+                <div class="portfolio-visual"><img class="folio-photo" src="portfolio/thumbs/gojos2-400.webp" srcset="portfolio/thumbs/gojos2-400.webp 400w, portfolio/thumbs/gojos2-520.webp 520w, portfolio/thumbs/gojos2-640.webp 640w, portfolio/thumbs/gojos2-960.webp 960w" sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" data-src="portfolio/thumbs/gojos2-400.webp" data-srcset="portfolio/thumbs/gojos2-400.webp 400w, portfolio/thumbs/gojos2-520.webp 520w, portfolio/thumbs/gojos2-640.webp 640w, portfolio/thumbs/gojos2-960.webp 960w" data-sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" width="1600" height="1600" alt="Gojo Avatar GFX" loading="lazy" decoding="async" fetchpriority="low"> <span class="folio-view" aria-hidden="true" data-i18n="portfolio.view">view</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.gojo.tag">GFX</span><h3 data-ptitle data-i18n="projects.gojo.title">Gojo Avatar GFX</h3><time class="folio-date" datetime="2025-10"><span class="folio-date-label" data-i18n="portfolio.created">created</span><span class="folio-date-sep" aria-hidden="true">·</span><span data-i18n="projects.gojo.published">October 2025</span></time><p data-pdesc data-i18n="projects.gojo.desc">Square avatar / profile piece - chrome type + purple magic atmosphere.</p><span class="folio-status is-live" data-pstatus="live"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusLive">live</span></span> <button type="button" class="folio-hit" data-open="gojo" aria-label="Open Gojo Avatar GFX"></button></div>
+              </article>
+              <article class="portfolio-card is-live" data-cat="three" data-project="quest" id="card-quest">
+                <div class="portfolio-visual"><img class="folio-photo" src="portfolio/thumbs/quest323-400.webp" srcset="portfolio/thumbs/quest323-400.webp 400w, portfolio/thumbs/quest323-520.webp 520w, portfolio/thumbs/quest323-640.webp 640w, portfolio/thumbs/quest323-960.webp 960w" sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" data-src="portfolio/thumbs/quest323-400.webp" data-srcset="portfolio/thumbs/quest323-400.webp 400w, portfolio/thumbs/quest323-520.webp 520w, portfolio/thumbs/quest323-640.webp 640w, portfolio/thumbs/quest323-960.webp 960w" data-sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" width="1600" height="2133" alt="Quest 3" loading="lazy" decoding="async" fetchpriority="low"> <span class="folio-view" aria-hidden="true" data-i18n="portfolio.view">view</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.quest.tag">3D</span><h3 data-ptitle data-i18n="projects.quest.title">Quest 3</h3><time class="folio-date" datetime="2026-01"><span class="folio-date-label" data-i18n="portfolio.created">created</span><span class="folio-date-sep" aria-hidden="true">·</span><span data-i18n="projects.quest.published">January 2026</span></time><p data-pdesc data-i18n="projects.quest.desc">product key visual: meta quest 3 headset and controllers.</p><span class="folio-status is-live" data-pstatus="live"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusLive">live</span></span> <button type="button" class="folio-hit" data-open="quest" aria-label="Open Quest 3"></button></div>
+              </article>
+            </div>
+          </div>
+          <div class="folio-block is-wip" id="folioWipBlock">
+            <h3 class="subhead" data-i18n="titles.wiphead">in progress</h3>
+            <div class="portfolio-grid" id="portfolioWip">
+              <article class="portfolio-card is-live" data-cat="gfx" data-project="evelyn" id="card-evelyn">
+                <div class="portfolio-visual"><img class="folio-photo" src="portfolio/thumbs/evelyn-400.webp" srcset="portfolio/thumbs/evelyn-400.webp 400w, portfolio/thumbs/evelyn-520.webp 520w, portfolio/thumbs/evelyn-640.webp 640w, portfolio/thumbs/evelyn-960.webp 960w" sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" data-src="portfolio/thumbs/evelyn-400.webp" data-srcset="portfolio/thumbs/evelyn-400.webp 400w, portfolio/thumbs/evelyn-520.webp 520w, portfolio/thumbs/evelyn-640.webp 640w, portfolio/thumbs/evelyn-960.webp 960w" data-sizes="(max-width: 640px) calc(100vw - 160px), (max-width: 900px) calc(50vw - 85px), (max-width: 1200px) calc((100vw - 200px) / 3), 320px" width="2048" height="2048" alt="Evelyn - full 2D character render with a painted environment" loading="lazy" decoding="async" fetchpriority="low"> <span class="folio-view" aria-hidden="true" data-i18n="portfolio.view">view</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.evelyn.tag">Render</span><h3 data-ptitle data-i18n="projects.evelyn.title">Evelyn · Full Render</h3>
+                  <p data-pdesc data-i18n="projects.evelyn.desc">first piece where i painted a full environment by hand: path, lawn, stones. all 2d, no 3d base. work in progress.</p><span class="folio-status" data-pstatus="wip"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusWIP">in progress</span></span>
+                  <button type="button" class="folio-hit" data-open="evelyn" aria-label="Open Evelyn · Full Render"></button></div>
+              </article>
+              <article class="portfolio-card" data-cat="animation" data-project="tojil2d" id="card-tojil2d">
+                <div class="portfolio-visual"><span class="kanji" aria-hidden="true">動</span> <span class="soon-badge" data-i18n="portfolio.soonWIP">WIP</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.tojil2d.tag">Live2D</span><h3 data-ptitle data-i18n="projects.tojil2d.title">Toji Live2D</h3>
+                  <p data-pdesc data-i18n="projects.tojil2d.desc">Live2D animation in progress - rig and motion for Toji Fushiguro. Separate from the GFX avatar.</p><span class="folio-status" data-pstatus="wip"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusWIP">in progress</span></span></div>
+              </article>
+              <article class="portfolio-card" data-cat="gfx" data-project="anime" id="card-anime">
+                <div class="portfolio-visual"><span class="kanji" aria-hidden="true">描</span> <span class="soon-badge" data-i18n="portfolio.soonWIP">WIP</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.anime.tag">Illustration</span><h3 data-ptitle data-i18n="projects.anime.title">Anime Style</h3>
+                  <p data-pdesc data-i18n="projects.anime.desc">learning to draw in anime style: anatomy, gesture, colour, stylization. working in clip studio paint.</p><span class="folio-status" data-pstatus="wip"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusWIP">in progress</span></span></div>
+              </article>
+              <article class="portfolio-card" data-cat="animation" data-project="aecompose" id="card-aecompose">
+                <div class="portfolio-visual"><span class="kanji" aria-hidden="true">編</span> <span class="soon-badge" data-i18n="portfolio.soonQ">Q</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.aecompose.tag">Motion</span><h3 data-ptitle data-i18n="projects.aecompose.title">AE Compositing</h3>
+                  <p data-pdesc data-i18n="projects.aecompose.desc">learning after effects compositing for animation pieces: layers, masks, easing, sound sync. queued, not live yet.</p><span class="folio-status is-queued" data-pstatus="queued"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusQueued">queued</span></span></div>
+              </article>
+              <article class="portfolio-card" data-cat="three" data-project="goo" id="card-goo">
+                <div class="portfolio-visual"><span class="kanji" aria-hidden="true">界</span> <span class="soon-badge" data-i18n="portfolio.soonWIP">WIP</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.goo.tag">3D</span><h3 data-ptitle data-i18n="projects.goo.title">Stylized Worlds</h3>
+                  <p data-pdesc data-i18n="projects.goo.desc">learning stylized worlds in blender with goo engine: look, lighting, a painted 3d space.</p><span class="folio-status" data-pstatus="wip"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusWIP">in progress</span></span></div>
+              </article>
+              <article class="portfolio-card" data-cat="three" data-project="chars" id="card-chars">
+                <div class="portfolio-visual"><span class="kanji" aria-hidden="true">形</span> <span class="soon-badge" data-i18n="portfolio.soonWIP">WIP</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.chars.tag">3D</span><h3 data-ptitle data-i18n="projects.chars.title">Anime Form</h3>
+                  <p data-pdesc data-i18n="projects.chars.desc">starting to model anime characters: structure, volumes, topology. stylized shading the way goo engine and unity hold a painted look.</p><span class="folio-status" data-pstatus="wip"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusWIP">in progress</span></span></div>
+              </article>
+              <article class="portfolio-card" data-cat="gfx" data-project="noxyrium" id="card-noxyrium">
+                <div class="portfolio-visual"><span class="kanji" aria-hidden="true">画</span> <span class="soon-badge" data-i18n="portfolio.soonWIP">WIP</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.noxyrium.tag">GFX</span><h3 data-ptitle data-i18n="projects.noxyrium.title">Noxyrium Identity</h3>
+                  <p data-pdesc data-i18n="projects.noxyrium.desc">brand system, banners and server gfx for noxyrium. the visual language of the project, still being forged.</p><span class="folio-status" data-pstatus="wip"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusWIP">in progress</span></span></div>
+              </article>
+              <article class="portfolio-card" data-cat="utilities" data-project="forge" id="card-forge">
+                <div class="portfolio-visual"><span class="kanji" aria-hidden="true">模</span> <span class="soon-badge" data-i18n="portfolio.soonWIP">WIP</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.forge.tag">Mod</span><h3 data-ptitle data-i18n="projects.forge.title">Forge MDK 1.20.1</h3>
+                  <p data-pdesc data-i18n="projects.forge.desc">a minecraft forge 1.20.1 mod on both sides of the connection, client and server: architecture, sync, gameplay systems. in progress.</p><span class="folio-status" data-pstatus="wip"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusWIP">in progress</span></span></div>
+              </article>
+              <article class="portfolio-card" data-cat="three" data-project="maya" id="card-maya">
+                <div class="portfolio-visual"><span class="kanji" aria-hidden="true">学</span> <span class="soon-badge" data-i18n="portfolio.soonQ">Q</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.maya.tag">3D</span><h3 data-ptitle data-i18n="projects.maya.title">Learning Maya</h3>
+                  <p data-pdesc data-i18n="projects.maya.desc">On the roadmap: 3d modeling, animation, rigging. Preparing for production work in a studio.</p><span class="folio-status is-queued" data-pstatus="queued"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusQueued">queued</span></span></div>
+              </article>
+              <article class="portfolio-card" data-cat="three" data-project="shaders" id="card-shaders">
+                <div class="portfolio-visual"><span class="kanji" aria-hidden="true">光</span> <span class="soon-badge" data-i18n="portfolio.soonQ">Q</span></div>
+                <div class="portfolio-meta"><span class="portfolio-tag" data-i18n="projects.shaders.tag">3D</span><h3 data-ptitle data-i18n="projects.shaders.title">Shader Notes</h3>
+                  <p data-pdesc data-i18n="projects.shaders.desc">Real-time shader sketches. GLSL now; HLSL next.</p><span class="folio-status is-queued" data-pstatus="queued"><i aria-hidden="true"></i> <span data-i18n="portfolio.statusQueued">queued</span></span></div>
+              </article>
+            </div>
+          </div>
+          <div class="folio-cta-row">
+            <p class="folio-hint" id="folioHint" data-i18n="portfolio.hint">click a ready card to open it large, workflow underneath</p><a class="folio-cta" id="folioCta" href="https://t.me/zazarymaru_bot" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram" aria-hidden="true"></i> <span data-i18n="portfolio.cta">commission / write me</span></a></div>
+        </div>
+      </section>
+      <section id="about" aria-labelledby="about-title">
+        <div class="panel wide">
+          <div class="floating-elements" aria-hidden="true">
+            <div class="floating-element">夢</div>
+            <div class="floating-element">心</div>
+            <div class="floating-element">道</div>
+            <div class="floating-element">魂</div>
+          </div>
+          <div class="section-kicker">02</div>
+          <h2 class="is-title" id="about-title" data-i18n="titles.about" data-kanji="心">about</h2>
+          <div class="about-content" id="aboutText">
+              <p>hey, i'm artyom. developer, artist and technical lead. i work across the stack, from low-level c++ and assembly to c#, python and the web. most of what i do sits in systems programming, reverse engineering and visual work.</p><p>every project gets the same discipline: clear naming, clean pipelines, revisions you can predict. whether i am analysing a binary in ida pro, building an opengl renderer or animating a steam loop, technical rigour and aesthetic intent have to hold together.</p><p>right now i am <span class="highlight">technical director</span> at <span class="highlight">noxyrium</span>, a minecraft server in development. i am also training as a <span class="highlight">technical artist</span>, with hlsl shaders at the art-engine boundary as the next step, and i keep exploring 2d/3d animation, illustration and stylized worlds in blender with goo engine.</p>
+          </div>
+          <h3 class="subhead" data-i18n="titles.value">what i bring</h3>
+          <p class="section-lead" id="valueLead" data-i18n="value.lead">what i actually get hired for.</p>
+          <div class="value-grid" id="valueGrid">
+              <article class="value-card reveal"><div class="value-card-head"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-code-tags"></use></svg></i><h3>technical direction</h3></div><p>architecture, performance, plugins. i hold the technical line of a project from start to ship.</p></article>
+              <article class="value-card reveal"><div class="value-card-head"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-movie-open-outline"></use></svg></i><h3>motion &amp; gfx</h3></div><p>steam loops, layer animation, illustration in motion. character focus and clean exports.</p></article>
+              <article class="value-card reveal"><div class="value-card-head"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-bug-outline"></use></svg></i><h3>systems &amp; reverse</h3></div><p>c++, winapi, ida, cheat engine. i read binaries and engines from the metal up.</p></article>
+              <article class="value-card reveal"><div class="value-card-head"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-earth"></use></svg></i><h3>worlds &amp; lookdev</h3></div><p>blender, goo engine, stylized 3d. still learning, already in use.</p></article>
+          </div>
+          <h3 class="subhead" data-i18n="titles.skills">skills</h3>
+          <div class="skill-groups" id="skillGroups">
+              <div class="skill-group"><h3 class="skill-group-title">code</h3><div class="skills"><article class="skill-card reveal" data-skill="cpp"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-cplusplus"></use></svg></i><h3>C++</h3><p>Low-level systems, performance.</p></article><article class="skill-card reveal" data-skill="csharp"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-csharp"></use></svg></i><h3>C#</h3><p>Unity, tooling, .NET.</p></article><article class="skill-card reveal" data-skill="python"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-python"></use></svg></i><h3>Python</h3><p>Automation and scripting.</p></article><article class="skill-card reveal" data-skill="asm"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-nasm"></use></svg></i><h3>NASM / Assembly</h3><p>x86/x64, reverse workflows.</p></article><article class="skill-card reveal" data-skill="html"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-html5"></use></svg></i><h3>HTML / JS</h3><p>Vanilla frontend.</p></article><article class="skill-card reveal" data-skill="winapi"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-windows"></use></svg></i><h3>WinAPI</h3><p>Windows internals.</p></article></div></div>
+              <div class="skill-group"><h3 class="skill-group-title">reverse</h3><div class="skills"><article class="skill-card reveal" data-skill="ida"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-file-search-outline"></use></svg></i><h3>IDA Pro</h3><p>Static binary analysis.</p></article><article class="skill-card reveal" data-skill="cheatengine"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-crosshairs"></use></svg></i><h3>Cheat Engine</h3><p>Dynamic memory, runtime.</p></article><article class="skill-card reveal" data-skill="imgui"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-imgui"></use></svg></i><h3>imgui</h3><p>Debug UI, automation.</p></article></div></div>
+              <div class="skill-group"><h3 class="skill-group-title">realtime &amp; engines</h3><div class="skills"><article class="skill-card reveal" data-skill="opengl"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-opengl"></use></svg></i><h3>OpenGL / GLSL</h3><p>Custom renderers, shaders.</p></article><article class="skill-card reveal" data-skill="unity"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-unity"></use></svg></i><h3>Unity</h3><p>Prototypes, scenes.</p></article></div></div>
+              <div class="skill-group"><h3 class="skill-group-title">image &amp; identity</h3><div class="skills"><article class="skill-card reveal" data-skill="photoshop"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-adobephotoshop"></use></svg></i><h3>Photoshop</h3><p>GFX, compositing, textures.</p></article><article class="skill-card reveal" data-skill="clipstudio"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-clipstudio"></use></svg></i><h3>Clip Studio Paint</h3><p>Illustration, characters.</p></article><article class="skill-card reveal" data-skill="design"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-design"></use></svg></i><h3>Design &amp; GFX</h3><p>Identity, type, composition.</p></article></div></div>
+              <div class="skill-group"><h3 class="skill-group-title">motion &amp; worlds</h3><div class="skills"><article class="skill-card reveal" data-skill="blender"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-blender"></use></svg></i><h3>Blender / Goo Engine</h3><p>Stylized worlds, 3D animation.</p></article><article class="skill-card reveal" data-skill="aftereffects"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-adobeaftereffects"></use></svg></i><h3>After Effects</h3><p>Motion, FX, montage.</p></article><article class="skill-card reveal" data-skill="animation"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-filmstrip"></use></svg></i><h3>2D, 3D &amp; Live2D</h3><p>Loops, FX, character motion.</p></article></div></div>
+          </div>
+          <h3 class="subhead" data-i18n="titles.experience" data-kanji="歴">experience</h3>
+          <div class="experience-head" id="experienceHead">
+            <details class="experience-collapse" id="experienceCollapse">
+              <summary class="experience-summary"><span class="exp-summary-left"><span class="exp-arrow" aria-hidden="true"></span> <span class="exp-summary-text" data-i18n="experienceSummary">what i have been up to</span> </span><span class="exp-summary-right" id="expSummaryRight"><span class="exp-summary-range" id="expSummaryRange" aria-hidden="true">2020 — 2026</span> <span class="exp-sort-slot" id="expSortSlot" aria-hidden="true"></span> <span class="exp-summary-meta" id="expSummaryMeta" aria-hidden="true"><span data-i18n="experienceCollapsed">tap to expand</span></span></span></summary>
+              <div class="experience-container">
+                <div class="timeline" id="timeline">
+                    <article class="timeline-item" data-exp="csharp"><div class="timeline-date">2020</div><h3 class="timeline-title">first c# project</h3><div class="timeline-content"><p>first real c# project. here i learned oop, async, and what "managed runtime" actually means. started with console apps and small tools.</p></div></article>
+                    <article class="timeline-item" data-exp="unity"><div class="timeline-date">2021</div><h3 class="timeline-title">unity &amp; c# - first games</h3><div class="timeline-content"><p>built my first playable games in <strong>unity</strong> with c#: scenes, prefabs, coroutines, the asset pipeline. shipped a couple of small prototypes.</p></div></article>
+                    <article class="timeline-item" data-exp="blender"><div class="timeline-date">2022</div><h3 class="timeline-title">blender - 3d &amp; game dev</h3><div class="timeline-content"><p>picked up <strong>blender</strong> for 3d modelling, sculpting and basic game dev. made my first environments, learned hard-surface modelling, and laid the foundation for all the 3d work since.</p></div></article>
+                    <article class="timeline-item" data-exp="cpp"><div class="timeline-date">2023</div><h3 class="timeline-title">c++ &amp; system programming</h3><div class="timeline-content"><p>went low-level with <strong>c++</strong> and systems programming: memory management, build systems, code that actually touches the metal. it fed straight into the engine work later.</p></div></article>
+                    <article class="timeline-item" data-exp="reverse"><div class="timeline-date">2024</div><h3 class="timeline-title">reverse engineering</h3><div class="timeline-content"><p>reverse engineering: reading binaries, mapping structures, writing tooling around disassembly. the debugging instincts i sharpened here show up in everything else.</p></div></article>
+                    <article class="timeline-item" data-exp="opengl"><div class="timeline-date">2024</div><h3 class="timeline-title">opengl / glsl - low-level rendering</h3><div class="timeline-content"><p>building a low-level 3d renderer with modern <strong>opengl</strong>, glfw, glad and glm: custom vertex and fragment shaders in <strong>glsl</strong>, mvp pipelines, lighting, geometry. the technical artist path runs through here.</p></div></article>
+                    <article class="timeline-item" data-exp="design"><div class="timeline-date">2025</div><h3 class="timeline-title">design &amp; gfx pipeline</h3><div class="timeline-content"><p>full design practice: visual identity, ui composition, typography, branding. avatars, gfx assets, thumbnails and promo material in photoshop, after effects and blender, with motion experiments for dynamic visual content.</p></div></article>
+                    <article class="timeline-item" data-exp="animation"><div class="timeline-date">2025</div><h3 class="timeline-title">2d &amp; 3d animation - blender / ae</h3><div class="timeline-content"><p>original animation in 2d and 3d. in <strong>blender</strong>: character and object rigging, keyframe animation, cinematic renders. in <strong>after effects</strong>: layer separation, compositing, motion graphics, video intros.</p></div></article>
+                    <article class="timeline-item" data-exp="drawing"><div class="timeline-date">2025 - present</div><h3 class="timeline-title">anime style - learning to draw</h3><div class="timeline-content"><p>learning to draw in anime style. anatomy, gesture, colour, stylisation. main tool is <strong>clip studio paint</strong>, with photoshop for processing. still practising character sketches and backgrounds.</p></div></article>
+                    <article class="timeline-item" data-exp="website"><div class="timeline-date">2025</div><h3 class="timeline-title">this website - vanilla js</h3><div class="timeline-content"><p>designed and built this portfolio from scratch in plain html, css and javascript, no frameworks: parallax video layers, language switching, sakura, custom cursor, effects toggle. it is both my portfolio and a lab for pure front-end.</p></div></article>
+                    <article class="timeline-item" data-exp="northmine"><div class="timeline-date">2025</div><h3 class="timeline-title">northmine.ru - developer</h3><div class="timeline-content"><p>worked as a developer on <strong>northmine.ru</strong>, a minecraft server project. server-side scripting, configuration, and small plugins. shipped in production, then moved on to <em>noxyrium</em>.</p></div></article>
+                    <article class="timeline-item" data-exp="live2d"><div class="timeline-date">2026 - present</div><h3 class="timeline-title">live2d - character rig &amp; animation</h3><div class="timeline-content"><p>studying <strong>live2d</strong> for character rigging and animation, the format behind vtuber and gacha workflows. building a portfolio piece around the toji character (see <em>toji 2d</em> in the portfolio).</p></div></article>
+                    <article class="timeline-item" data-exp="maya"><div class="timeline-date">2026 - present</div><h3 class="timeline-title">autodesk maya - learning 3d pipeline</h3><div class="timeline-content"><p>learning <strong>autodesk maya</strong> as a third 3d package next to blender and after effects, focused on industry rigging, character animation and studio pipelines, so the 3d portfolio ships in a professional workflow.</p></div></article>
+                    <article class="timeline-item" data-exp="ta"><div class="timeline-date">2026 - present</div><h3 class="timeline-title">technical artist (unity, maya, blender)</h3><div class="timeline-content"><p>studying as a <strong>technical artist</strong> across <strong>unity, maya and blender</strong>. i write custom shaders in <strong>glsl and hlsl</strong>, build render pipelines, and automate the repetitive parts with <strong>python scripts in maya</strong> and <strong>blender add-ons</strong> (geometry nodes, bpy, asset batchers, export pipelines). the bridge between code and art, including the boring parts nobody wants to click through by hand.</p></div></article>
+                    <article class="timeline-item" data-exp="noxyrium"><div class="timeline-date">2026 - present</div><h3 class="timeline-title">noxyrium - technical director</h3><div class="timeline-content"><p>technical director at <strong>noxyrium</strong>, an atmospheric minecraft server in active development: server architecture, performance, custom plugins, infrastructure, and the technical team.</p></div></article>
+                </div>
+              </div>
+            </details><button type="button" class="exp-sort-btn is-overlay" id="expSortBtn" aria-pressed="false" title="Toggle order"><span class="sr-only">Toggle order</span><i class="fa-solid fa-arrow-down-wide-short exp-sort-icon" aria-hidden="true"></i></button></div>
+          <h3 class="subhead" data-i18n="titles.uses" data-kanji="具">setup</h3>
+          <p class="section-lead" id="usesLead" data-i18n="uses.lead">the software i actually open.</p>
+          <div class="use-grid" id="useGrid">
+              <article class="use-group reveal"><div class="use-group-head"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-palette"></use></svg></i><h3>create</h3></div><ul><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-blender"></use></svg></i><span>Blender</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-shape-outline"></use></svg></i><span>Goo Engine</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-adobeaftereffects"></use></svg></i><span>After Effects</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-adobephotoshop"></use></svg></i><span>Photoshop</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-clipstudio"></use></svg></i><span>Clip Studio Paint</span></li></ul></article>
+              <article class="use-group reveal"><div class="use-group-head"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-code-tags"></use></svg></i><h3>code</h3></div><ul><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-cplusplus"></use></svg></i><span>C++</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-csharp"></use></svg></i><span>C#</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-python"></use></svg></i><span>Python</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-html5"></use></svg></i><span>vanilla HTML/CSS/JS</span></li></ul></article>
+              <article class="use-group reveal"><div class="use-group-head"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-magnify"></use></svg></i><h3>reverse</h3></div><ul><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-file-search-outline"></use></svg></i><span>IDA Pro</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-crosshairs"></use></svg></i><span>Cheat Engine</span></li></ul></article>
+              <article class="use-group reveal"><div class="use-group-head"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-cube-outline"></use></svg></i><h3>runtime</h3></div><ul><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-unity"></use></svg></i><span>Unity</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-opengl"></use></svg></i><span>OpenGL / GLSL</span></li></ul></article>
+          </div>
+          <h3 class="subhead" data-i18n="titles.desk" data-kanji="机">desk</h3>
+          <p class="section-lead" id="hwLead" data-i18n="hw.lead">the desk i work on.</p>
+          <div class="hw-grid" id="hwGrid">
+              <article class="hw-card reveal"><span>cpu</span><strong>Intel Core i5-10400F</strong></article>
+              <article class="hw-card reveal"><span>memory</span><strong>32 GB</strong></article>
+              <article class="hw-card reveal"><span>gpu</span><strong>NVIDIA GeForce RTX 4060 8 GB</strong></article>
+              <article class="hw-card reveal"><span>storage</span><strong>1 TB SSD</strong></article>
+              <article class="hw-card reveal"><span>display</span><strong>1920×1080 · 60 Hz</strong></article>
+              <article class="hw-card reveal"><span>os</span><strong>Windows 11 Pro</strong></article>
+              <article class="hw-card reveal"><span>keyboard</span><strong>Ajazz AK820 Pro</strong></article>
+              <article class="hw-card reveal"><span>mouse</span><strong>Ajazz AJ179 Pro</strong></article>
+              <article class="hw-card reveal"><span>tablet</span><strong>XPPen Deco 640</strong></article>
+          </div>
+        </div>
+      </section>
+      <section id="faq" aria-labelledby="faq-title">
+        <div class="panel wide">
+          <div class="section-kicker">03</div>
+          <h2 class="is-title" id="faq-title" data-i18n="titles.faq" data-kanji="問">faq</h2>
+          <p class="section-lead" id="faqLead" data-i18n="faq.lead">short answers. telegram for the long ones.</p>
+          <div class="faq-list" id="faqList">
+              <details class="faq-item" data-faq=""><summary>what do i call you?</summary><div class="faq-answer"><p>artyom (zazary).</p></div></details>
+              <details class="faq-item" data-faq=""><summary>what do you do?</summary><div class="faq-answer"><p>steam artwork, 2d/3d design, software (c++, c#, python, nasm), reverse engineering.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>where is the portfolio?</summary><div class="faq-answer"><p>this site - zazaryx.github.io. open any piece and the workflow + final are right there.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>how do we talk?</summary><div class="faq-answer"><p>telegram bot @zazarymaru_bot is the main channel. email if you prefer a thread. replies in 2-6 hours.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>what timezone?</summary><div class="faq-answer"><p>utc+7 (msk +4 hours, kemerovo).</p></div></details>
+              <details class="faq-item" data-faq=""><summary>how do i pay?</summary><div class="faq-answer"><p>via donatealerts if you're abroad. if you're in russia / cis, you can also pay via sbp (russian fast payment system) or by bank card. 50% upfront before i start, 50% after you approve the final. no work without the upfront payment.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>schedule and deadlines?</summary><div class="faq-answer"><p>i take orders in the second half of the day and on weekends. exact deadline comes after i read the brief.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>what is the workflow?</summary><div class="faq-answer"><p>i share intermediate stages (sketches, 3d drafts, rough cuts, software builds) so we steer in the right direction.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>what about revisions?</summary><div class="faq-answer"><p>reasonable revisions on the brief are free. full re-concept or a from-scratch redo is paid extra.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>what do you need from me?</summary><div class="faq-answer"><p>a clear brief, references / examples (for design / 3d) or a technical task description (for software).</p></div></details>
+              <details class="faq-item" data-faq=""><summary>how do i receive the result?</summary><div class="faq-answer"><p>final animated / static file (.gif, .png, .mp4) optimised for steam, or 3d renders / source files, or a built piece of software (.exe, source on agreement). rights transfer after full payment.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>what if i cancel?</summary><div class="faq-answer"><p>if you cancel after i started, the upfront payment is not refunded (covers the time already spent).</p></div></details>
+              <details class="faq-item" data-faq=""><summary>what do you not take?</summary><div class="faq-answer"><p>online games (no cheats / mods for online games), scam projects, and tasks i cannot stand behind.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>what does a commission start at?</summary><div class="faq-answer"><p>the price list opens at 500 rub for a static avatar, banner or preview and tops out at 4 000 rub for a full steam profile pack. the numbers there are approximate and the currency switches next to them; the exact figure comes after i read the brief.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>can you animate artwork i already have?</summary><div class="faq-answer"><p>yes - that is the animated steam artwork line, from 1 500 rub, priced as heavy animation with detailing and sliced layers. layers kept apart make it easier to plan; from a flat image i have to cut the parts out first.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>what exactly do you do in 3d?</summary><div class="faq-answer"><p>3d elements inside a 2d piece, a scene build and render for a product or an environment, and a complex scene with post or animation - from 1 000, 1 500 and 2 500 rub. the 3d side of the portfolio is still growing, and the pricing reflects that.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>which programs do you work in?</summary><div class="faq-answer"><p>the uses block lists what i actually open: blender, goo engine, after effects, photoshop and clip studio paint for the visual side, c++, c#, python and plain html/css/js for code, ida pro and cheat engine for reverse work, unity and opengl/glsl for realtime.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>do i get the sources?</summary><div class="faq-answer"><p>the split is the same as in the price list: a finished file for design and animation, renders or source files for 3d, a working build for software with the source on agreement. rights transfer once the order is paid in full.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>how do we actually start?</summary><div class="faq-answer"><p>open the brief constructor under the price or in contacts, answer what you know, press send and it goes straight to @zazarymaru_bot.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>what if i see it is going the wrong way?</summary><div class="faq-answer"><p>intermediate stages reach you before the final: sketches, 3d drafts, rough cuts, a build. that way a wrong direction gets fixed while it is still cheap. fixes inside the brief are free, a full re-concept is billed separately.</p></div></details>
+              <details class="faq-item" data-faq=""><summary>can i write in english?</summary><div class="faq-answer"><p>yes. the portfolio has english, russian, japanese and chinese versions and the price list converts currency, so write in english or russian - whichever is easier for you.</p></div></details>
+          </div>
+        </div>
+      </section>
+      <section id="pricing" aria-labelledby="pricing-title">
+        <div class="panel wide">
+          <div class="section-kicker">04</div>
+          <h2 class="is-title" id="pricing-title" data-i18n="titles.price" data-kanji="金">price</h2>
+          <p class="section-lead" id="priceNote" data-i18n="faq.price.note">exact price depends on complexity, scope and deadline (+30-50% for "needed tomorrow").</p>
+          <p class="price-currency-note" data-i18n="faq.price.currencyNote">prices are approximate. final quote after reading the brief.</p>
+          <div class="price-currency" id="priceCurrency" role="group" aria-label="currency" data-i18n-aria="a11y.currency"><button type="button" class="price-cur-btn" data-cur="RUB" aria-pressed="false">RUB ₽</button> <button type="button" class="price-cur-btn" data-cur="USD" aria-pressed="false">USD $</button> <button type="button" class="price-cur-btn" data-cur="JPY" aria-pressed="false">JPY ¥</button> <button type="button" class="price-cur-btn" data-cur="CNY" aria-pressed="false">CNY ￥</button></div>
+          <div class="price-grid" id="priceGrid">
+              <article class="price-card reveal" data-kanji="画"><div class="price-head"><span class="price-kanji" aria-hidden="true">画</span><h3 class="price-title">design and steam artwork</h3></div><ul class="price-list"><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">static avatar / banner / preview</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$6</span><span class="price-cur"></span></span></li><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">animated steam artwork (heavy animation, detailing, sliced layers)</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$18</span><span class="price-cur"></span></span></li><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">full steam profile pack, turnkey</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$47</span><span class="price-cur"></span></span></li></ul></article>
+              <article class="price-card reveal" data-kanji="界"><div class="price-head"><span class="price-kanji" aria-hidden="true">界</span><h3 class="price-title">3d graphics and compositing</h3></div><p class="price-note">i am actively expanding my 3d portfolio, hence the pricing.</p><ul class="price-list"><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">3d elements integrated into a 2d design / art</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$12</span><span class="price-cur"></span></span></li><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">3d scene build and render (product, environment)</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$18</span><span class="price-cur"></span></span></li><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">complex 3d scene + post / animation</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$29</span><span class="price-cur"></span></span></li></ul></article>
+              <article class="price-card reveal" data-kanji="剣"><div class="price-head"><span class="price-kanji" aria-hidden="true">剣</span><h3 class="price-title">software (c++, c#, python, nasm)</h3></div><ul class="price-list"><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">scripts / parsers / auto-clickers (python)</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$12</span><span class="price-cur"></span></span></li><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">telegram / discord bots</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$18</span><span class="price-cur"></span></span></li><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">utilities / gui apps (c++, c#)</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$24</span><span class="price-cur"></span></span></li><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">low-level tools / software (nasm / c++)</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$47</span><span class="price-cur"></span></span></li></ul></article>
+              <article class="price-card reveal" data-kanji="道"><div class="price-head"><span class="price-kanji" aria-hidden="true">道</span><h3 class="price-title">reverse engineering and modding</h3></div><ul class="price-list"><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">program dump / unpacking / analysis</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$24</span><span class="price-cur"></span></span></li><li class="price-item"><span class="price-bullet" aria-hidden="true">✦</span><span class="price-name">trainers / cheats for offline games</span><span class="price-sep" aria-hidden="true"></span><span class="price-value"><span class="price-from">from </span><span class="price-num">$35</span><span class="price-cur"></span></span></li></ul></article>
+          </div>
+          <div class="price-terms" id="priceTerms">
+              <h3 class="price-terms-title">how the order works</h3>
+              <ul class="price-terms-list"><li class="price-term"><span class="price-term-t">what you get</span><span class="price-term-b">a file ready for steam (.gif, .png, .mp4), 3d renders or source files, or a built program (.exe). source code for software on agreement.</span></li><li class="price-term"><span class="price-term-t">revisions</span><span class="price-term-b">reasonable fixes inside the brief are free. a full change of concept or a redo from scratch is billed extra.</span></li><li class="price-term"><span class="price-term-t">payment</span><span class="price-term-b">50% before i start, 50% after you approve the final. i do not start without the upfront part.</span></li><li class="price-term"><span class="price-term-t">deadlines</span><span class="price-term-b">i name the deadline after reading the brief. orders go in the second half of the day and on weekends. a rush job is +30-50%.</span></li><li class="price-term"><span class="price-term-t">stages</span><span class="price-term-b">i show the intermediate work: sketches, 3d drafts, rough cuts, builds. we correct the direction early, not at the end.</span></li><li class="price-term"><span class="price-term-t">rights</span><span class="price-term-b">they transfer to you after the full payment.</span></li></ul>
+              <button type="button" class="price-terms-link" data-brief-open="" aria-haspopup="dialog" aria-controls="briefModal">build the brief here</button>
+          </div>
+        </div>
+      </section>
+      <section id="contact" aria-labelledby="contact-title">
+        <div class="panel">
+          <div class="section-kicker">05</div>
+          <h2 class="is-title" id="contact-title" data-i18n="titles.contact" data-kanji="信">contact</h2>
+          <p class="section-lead" id="contactLead" data-i18n="contact.lead">send a brief first; longer back-and-forth goes through the telegram bot.</p>
+          <div class="contact-grid"><a class="contact-card" href="https://t.me/zazarymaru_bot" target="_blank" rel="noopener noreferrer" data-link="telegram"><i class="cc-arrow fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span class="cc-icon" aria-hidden="true"><i class="fa-brands fa-telegram"></i></span><span class="cc-label" data-i18n="footerLinks.telegram">telegram bot</span> <span class="cc-handle">@zazarymaru_bot</span> </a><a class="contact-card" href="https://t.me/ZazaryX" target="_blank" rel="noopener noreferrer" data-link="telegram-channel"><i class="cc-arrow fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span class="cc-icon" aria-hidden="true"><i class="fa-solid fa-bullhorn"></i></span><span class="cc-label" data-i18n="contact.tgGroup">telegram channel</span> <span class="cc-handle">@ZazaryX</span> <span class="cc-note" data-i18n="contact.tgGroupDesc">public channel about life &amp; updates</span> </a><button type="button" class="contact-card contact-card-modal" id="emailCard" data-link="email" aria-haspopup="dialog" aria-controls="emailModal"><i class="cc-arrow fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span class="cc-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span><span class="cc-label" data-i18n="footerLinks.email">email</span> <span class="cc-handle" data-email-here></span> <span class="cc-note" data-i18n="contact.emailHint">click to open</span></button> <a class="contact-card" href="https://x.com/ZazaryXS" data-link="x" data-x-href="true" target="_blank" rel="noopener noreferrer"><i class="cc-arrow fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span class="cc-icon" aria-hidden="true"><i class="fa-brands fa-x-twitter"></i></span><span class="cc-label" data-i18n="footerLinks.x">twitter</span> <span class="cc-handle">@ZazaryXS</span> <span class="cc-note" data-i18n="contact.xHint">drawings, WIP and release notes</span></a><a class="contact-card" href="https://github.com/ZazaryX" target="_blank" rel="noopener noreferrer" data-link="github"><i class="cc-arrow fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span class="cc-icon" aria-hidden="true"><i class="fa-brands fa-github"></i></span><span class="cc-label" data-i18n="footerLinks.github">github</span> <span class="cc-handle">@ZazaryX</span> </a><button type="button" class="contact-card contact-card-modal" id="wechatCard" data-link="wechat" aria-haspopup="dialog" aria-controls="wechatModal"><i class="cc-arrow fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span class="cc-icon" aria-hidden="true"><i class="fa-brands fa-weixin"></i></span><span class="cc-label" data-i18n="contact.wechat">wechat</span> <span class="cc-handle">@ZazaryXS</span> <span class="cc-note" data-i18n="contact.wechatHint">scan QR to add</span></button></div><a class="folio-cta contact-cta" href="https://t.me/zazarymaru_bot" target="_blank" rel="noopener noreferrer" id="contactCta" data-i18n="contact.cta">discuss a project</a></div>
+      </section>
+    </main>
+    <div class="folio-modal" id="folioModal" role="dialog" inert aria-modal="true" aria-labelledby="folioModalTitle" aria-hidden="true">
+      <div class="folio-modal-card" id="folioModalCard"><button type="button" class="folio-close" id="folioClose" aria-label="close" data-i18n-aria="a11y.close">×</button> <span class="portfolio-tag" id="folioModalTag"></span><h3 id="folioModalTitle">Project</h3>
+        <p class="folio-published"><span data-i18n="modal.published">created</span> <time id="folioModalPublished"></time></p>
+        <p id="folioModalDesc">
+        </p>
+        <div class="folio-media">
+          <video class="folio-modal-video" id="folioModalVideo" muted loop playsinline hidden>
+          </video><img class="folio-modal-img" id="folioModalImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Cpath fill='%2307070c' d='M0 0h1v1H0z'/%3E%3C/svg%3E" alt="" hidden></div>
+        <div class="folio-case" id="folioCase" hidden>
+          <p class="fw-label" id="folioCaseLabel" data-i18n="modal.processCase">process case</p>
+          <video class="folio-case-video" id="folioCaseVideo" controls muted loop playsinline preload="none" hidden>
+          </video>
+          <p class="folio-case-note" id="folioCaseNote" hidden>
+          </p>
+        </div>
+        <div class="folio-workflow" id="folioWorkflow" hidden>
+          <p class="fw-label" id="fwTaskLabel" data-i18n="modal.fwTask">task</p>
+          <p class="fw-task" id="fwTask">
+          </p>
+          <p class="fw-label" id="fwFlowLabel" data-i18n="modal.fwFlow">workflow</p>
+          <ol class="fw-steps" id="fwSteps">
+          </ol>
+          <p class="fw-label" id="fwLessonsLabel" data-i18n="modal.fwLessons">lessons</p>
+          <div class="fw-lessons" id="fwLessons">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="brief-modal" id="briefModal" role="dialog" inert aria-modal="true" aria-labelledby="briefModalTitle" aria-hidden="true">
+      <div class="brief-modal-card">
+        <button type="button" class="brief-close" id="briefClose" aria-label="close" data-i18n-aria="a11y.close">×</button>
+            <div class="brief" id="brief">
+              <h3 class="brief-title" id="briefModalTitle" data-i18n="brief.title">build the brief here</h3>
+              <p class="brief-lead" data-i18n="brief.lead">nine short questions, then anything you want to add. the message writes itself and goes straight to @zazarymaru_bot.</p>
+              <form class="brief-form" id="briefForm" autocomplete="off" novalidate>
+                <fieldset class="brief-group" data-group="task">
+                  <legend class="brief-legend" data-i18n="brief.taskLabel">what do you need</legend>
+                  <div class="brief-options"></div>
+                </fieldset>
+                <fieldset class="brief-group" data-group="motion">
+                  <legend class="brief-legend" data-i18n="brief.motionLabel">static or moving</legend>
+                  <div class="brief-options"></div>
+                </fieldset>
+                <fieldset class="brief-group" data-group="cast">
+                  <legend class="brief-legend" data-i18n="brief.castLabel">what is in the frame</legend>
+                  <div class="brief-options"></div>
+                </fieldset>
+                <fieldset class="brief-group" data-group="style">
+                  <legend class="brief-legend" data-i18n="brief.styleLabel">mood and colour</legend>
+                  <div class="brief-options"></div>
+                </fieldset>
+                <fieldset class="brief-group" data-group="place">
+                  <legend class="brief-legend" data-i18n="brief.placeLabel">where it lands</legend>
+                  <div class="brief-options"></div>
+                </fieldset>
+                <fieldset class="brief-group" data-group="deadline">
+                  <legend class="brief-legend" data-i18n="brief.deadlineLabel">when you need it</legend>
+                  <div class="brief-options"></div>
+                </fieldset>
+                <fieldset class="brief-group" data-group="budget">
+                  <legend class="brief-legend" data-i18n="brief.budgetLabel">budget</legend>
+                  <div class="brief-options"></div>
+                </fieldset>
+                <fieldset class="brief-group" data-group="pay">
+                  <legend class="brief-legend" data-i18n="brief.payLabel">payment method</legend>
+                  <div class="brief-options"></div>
+                </fieldset>
+                <fieldset class="brief-group" data-group="have">
+                  <legend class="brief-legend" data-i18n="brief.haveLabel">what you already have</legend>
+                  <div class="brief-options"></div>
+                </fieldset>
+                <fieldset class="brief-group" data-group="deliver">
+                  <legend class="brief-legend" data-i18n="brief.deliverLabel">what you need in hand</legend>
+                  <div class="brief-options"></div>
+                </fieldset>
+                <div class="brief-group brief-notes">
+                  <label class="brief-legend" for="briefNotes" data-i18n="brief.notesLabel">add anything else</label>
+                  <textarea id="briefNotes" class="brief-input" rows="3" maxlength="600" data-i18n-placeholder="brief.notesPlaceholder" placeholder="character, size, resolution, engine, anything about the deadline"></textarea>
+                </div>
+                <div class="brief-group brief-link">
+                  <label class="brief-legend" for="briefLink" data-i18n="brief.linkLabel">a link to references or a spec</label>
+                  <input id="briefLink" class="brief-input" type="text" inputmode="url" spellcheck="false" maxlength="300" data-i18n-placeholder="brief.linkPlaceholder" placeholder="paste a link - it goes through as text, nothing opens on its own">
+                </div>
+                <div class="brief-out">
+                  <label class="brief-preview-label" for="briefPreview" data-i18n="brief.previewLabel">what i will read</label>
+                  <textarea id="briefPreview" class="brief-input brief-preview" rows="8" readonly tabindex="-1" aria-live="polite"></textarea>
+                  <label class="brief-consent"><input type="checkbox" id="briefContactOk"><span data-i18n="brief.contactOk">you can dm me on telegram about this order</span></label>
+                  <div class="brief-login" id="tgLogin"><span class="brief-login-state" id="tgLoginState"></span></div>
+                  <div class="brief-actions">
+                    <button type="submit" class="brief-cta" data-i18n="brief.cta">open in telegram</button>
+                    <button type="button" class="brief-bot" data-i18n="brief.botCta">send via bot</button>
+                    <button type="button" class="brief-copy" data-i18n="brief.copy">copy the text</button>
+                    <a class="brief-miniapp" id="briefMiniappLink" data-i18n="brief.miniappCta" hidden>open in the mini app with data</a>
+                    <button type="reset" class="brief-reset" data-i18n="brief.reset">clear</button>
+                  </div>
+                  <p class="brief-note" data-i18n="brief.note">the brief goes straight to @zazarymaru_bot. nothing is stored on this site.</p>
+                  <p class="brief-warn" id="briefWarn" role="status" hidden></p>
+                </div>
+              </form>
+            </div>
+      </div>
+    </div>
+    <div class="wechat-modal" id="wechatModal" role="dialog" inert aria-modal="true" aria-labelledby="wechatModalTitle" aria-hidden="true">
+      <div class="wechat-modal-card"><button type="button" class="wechat-close" id="wechatClose" aria-label="close" data-i18n-aria="a11y.close">×</button> <span class="wechat-eyebrow" data-i18n="contact.wechat">wechat</span><h3 id="wechatModalTitle" data-i18n="contact.wechatTitle">scan to add on wechat</h3>
+        <div class="wechat-qr"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Cpath fill='%2307070c' d='M0 0h1v1H0z'/%3E%3C/svg%3E" data-src="images/wechatcode-640.webp" alt="Wechat QR code" id="wechatQr" width="640" height="640" loading="lazy" decoding="async"></div>
+        <p class="wechat-id"><span class="wechat-id-label" data-i18n="contact.wechatIdLabel">Wechat ID</span> <span class="wechat-id-value" id="wechatIdValue">ZazaryXS</span> <button type="button" class="wechat-copy" id="wechatCopy" aria-label="copy WeChat ID" data-i18n-aria="a11y.copyWechatId"><i class="wechat-copy-icon fa-solid fa-copy" aria-hidden="true"></i><i class="wechat-check-icon fa-solid fa-check" aria-hidden="true"></i></button></p>
+        <p class="wechat-hint" data-i18n="contact.wechatHint">scan QR to add</p>
+      </div>
+    </div>
+    <div class="email-modal" id="emailModal" role="dialog" inert aria-modal="true" aria-labelledby="emailModalTitle" aria-hidden="true">
+      <div class="email-modal-card"><button type="button" class="email-close" id="emailClose" aria-label="close" data-i18n-aria="a11y.close">×</button> <span class="email-eyebrow" data-i18n="footerLinks.email">email</span><div class="email-icon-wrap" aria-hidden="true"><i class="email-icon fa-solid fa-envelope"></i></div>
+        <h3 id="emailModalTitle" data-i18n="contact.emailTitle">drop a line</h3>
+        <p class="wechat-id email-pill"><span class="wechat-id-label" data-i18n="contact.emailIdLabel">Address</span> <span class="wechat-id-value" id="emailIdValue" data-email-here></span> <button type="button" class="wechat-copy" id="emailCopy" aria-label="copy email" data-i18n-aria="a11y.copyEmail"><i class="wechat-copy-icon fa-solid fa-copy" aria-hidden="true"></i><i class="wechat-check-icon fa-solid fa-check" aria-hidden="true"></i></button></p>
+        <div class="email-actions"><button type="button" class="email-action email-action-mail" id="emailMailto"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i><span data-i18n="contact.emailOpen">open in mail app</span></button></div>
+        <p class="wechat-hint" data-i18n="contact.emailHintModal">copy the address or tap to open your mail client</p>
+      </div>
+    </div>
+    <div class="folio-zoom" id="folioZoom" hidden inert role="dialog" aria-modal="true" aria-label="image preview" data-i18n-aria="a11y.imagePreview"><img id="folioZoomImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Cpath fill='%2307070c' d='M0 0h1v1H0z'/%3E%3C/svg%3E" alt=""><p class="folio-zoom-hint" id="folioZoomHint" data-i18n="modal.zoomHint">click to close</p>
+    </div>
+    <footer>
+      <div class="footer-inner">
+        <p class="footer-mark"><span class="footer-mark-text">ZazaryRealm</span> <span class="footer-mark-kanji" aria-hidden="true">鬼</span></p>
+        <p class="footer-copy" id="footerCopy" data-i18n="footer">© 2026 Artyom | Zazary Realm. All rights reserved.</p>
+        <nav class="footer-links" aria-label="footer" data-i18n-aria="a11y.footer"><button type="button" class="footer-link-btn" id="footerEmail" data-link="email" aria-label="email" data-i18n-aria="a11y.email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></button> <a href="https://t.me/zazarymaru_bot" target="_blank" rel="noopener noreferrer" aria-label="telegram" data-link="telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a href="https://x.com/ZazaryXS" data-link="x" data-x-href="true" target="_blank" rel="noopener noreferrer" aria-label="twitter"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a href="https://github.com/ZazaryX" target="_blank" rel="noopener noreferrer" aria-label="github" data-link="github"><i class="fa-brands fa-github" aria-hidden="true"></i></a></nav>
+      </div>
+    </footer>
+    <template id="petalTemplate">
+      <div class="sakura-petal"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path fill="#c4c4cc" fill-opacity="0.82" d="M10,2 C12,2 15,5 15,8 C15,12 12,15 10,18 C8,15 5,12 5,8 C5,5 8,2 10,2 Z M10,5 C11,5 12,6 12,8 C12,10 11,12 10,14 C9,12 8,10 8,8 C8,6 9,5 10,5 Z"></path></svg></div>
+    </template>
+    <noscript>
+      <link rel="stylesheet" href="css/nojs.css">
+    </noscript>
+    <script src="js/main.min.js?v=20261212e" defer>
+    </script>
+  </body>
+</html>

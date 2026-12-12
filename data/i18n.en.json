@@ -1,0 +1,907 @@
+{
+ "lang": "en",
+ "htmlLang": "en",
+ "nav": {
+  "works": "works",
+  "about": "about",
+  "faq": "faq",
+  "contact": "contact",
+  "price": "price"
+ },
+ "titles": {
+  "portfolio": "portfolio",
+  "about": "about",
+  "value": "what i bring",
+  "skills": "skills",
+  "experience": "experience",
+  "uses": "setup",
+  "desk": "desk",
+  "faq": "faq",
+  "contact": "contact",
+  "ready": "ready",
+  "wiphead": "in progress",
+  "price": "price"
+ },
+ "hero": {
+  "kicker": "Zazary Realm",
+  "tag": "developer · artist · technical director",
+  "cta": "EXPLORE WORKS"
+ },
+ "preloader": {
+  "kicker": "Zazary Realm",
+  "status": "loading",
+  "skip": "skip",
+  "progress": "loading progress"
+ },
+ "a11y": {
+  "skip": "skip to content",
+  "navigation": "navigation",
+  "settings": "settings",
+  "close": "close",
+  "menu": "menu",
+  "language": "language",
+  "switchLanguage": "switch language",
+  "primaryNav": "primary",
+  "mobileNav": "mobile navigation",
+  "categories": "portfolio categories",
+  "currency": "currency",
+  "imagePreview": "image preview",
+  "footer": "footer",
+  "email": "email",
+  "fxTitle": "effects",
+  "copyWechatId": "copy WeChat ID",
+  "copyEmail": "copy email",
+  "openProject": "open {title}"
+ },
+ "footer": "© 2026 Artyom | Zazary Realm. All rights reserved.",
+ "footerLinks": {
+  "email": "email",
+  "telegram": "telegram bot",
+  "x": "twitter",
+  "github": "github"
+ },
+ "openMenu": "Menu",
+ "filters": {
+  "all": "all",
+  "gfx": "GFX",
+  "animation": "animation",
+  "three": "3D",
+  "utilities": "utilities"
+ },
+ "portfolio": {
+  "lead": "ready work first. click a piece to open it large with the write-up.",
+  "stats": "8 live · 2025-2026 archive",
+  "hint": "click a ready card to open it large, workflow underneath",
+  "cta": "commission / write me",
+  "view": "view",
+  "created": "created",
+  "statusLive": "live",
+  "statusWIP": "in progress",
+  "statusQueued": "queued",
+  "soonWIP": "WIP",
+  "soonQ": "Q",
+  "empty": "nothing here yet - check back soon",
+  "wipSummary": "{n} in progress or queued",
+  "wipShow": "show the cards",
+  "wipHide": "collapse back to a list"
+ },
+ "value": {
+  "lead": "what i actually get hired for.",
+  "items": [
+   {
+    "t": "technical direction",
+    "b": "architecture, performance, plugins. i hold the technical line of a project from start to ship.",
+    "icon": "ic:code-tags"
+   },
+   {
+    "t": "motion & gfx",
+    "b": "steam loops, layer animation, illustration in motion. character focus and clean exports.",
+    "icon": "ic:movie-open-outline"
+   },
+   {
+    "t": "systems & reverse",
+    "b": "c++, winapi, ida, cheat engine. i read binaries and engines from the metal up.",
+    "icon": "ic:bug-outline"
+   },
+   {
+    "t": "worlds & lookdev",
+    "b": "blender, goo engine, stylized 3d. still learning, already in use.",
+    "icon": "ic:earth"
+   }
+  ]
+ },
+ "skillGroups": {
+  "code": "code",
+  "reverse": "reverse",
+  "realtime": "realtime & engines",
+  "image": "image & identity",
+  "motion": "motion & worlds"
+ },
+ "skillCopy": {
+  "cpp": "Low-level systems, performance.",
+  "csharp": "Unity, tooling, .NET.",
+  "python": "Automation and scripting.",
+  "asm": "x86/x64, reverse workflows.",
+  "html": "Vanilla frontend.",
+  "winapi": "Windows internals.",
+  "ida": "Static binary analysis.",
+  "cheatengine": "Dynamic memory, runtime.",
+  "imgui": "Debug UI, automation.",
+  "opengl": "Custom renderers, shaders.",
+  "unity": "Prototypes, scenes.",
+  "photoshop": "GFX, compositing, textures.",
+  "clipstudio": "Illustration, characters.",
+  "design": "Identity, type, composition.",
+  "blender": "Stylized worlds, 3D animation.",
+  "aftereffects": "Motion, FX, montage.",
+  "animation": "Loops, FX, character motion."
+ },
+ "experience": {
+  "csharp": {
+   "date": "2020",
+   "title": "first c# project"
+  },
+  "unity": {
+   "date": "2021",
+   "title": "unity & c# - first games"
+  },
+  "blender": {
+   "date": "2022",
+   "title": "blender - 3d & game dev"
+  },
+  "cpp": {
+   "date": "2023",
+   "title": "c++ & system programming"
+  },
+  "reverse": {
+   "date": "2024",
+   "title": "reverse engineering"
+  },
+  "opengl": {
+   "date": "2024",
+   "title": "opengl / glsl - low-level rendering"
+  },
+  "design": {
+   "date": "2025",
+   "title": "design & gfx pipeline"
+  },
+  "animation": {
+   "date": "2025",
+   "title": "2d & 3d animation - blender / ae"
+  },
+  "drawing": {
+   "date": "2025 - present",
+   "title": "anime style - learning to draw"
+  },
+  "website": {
+   "date": "2025",
+   "title": "this website - vanilla js"
+  },
+  "northmine": {
+   "date": "2025",
+   "title": "northmine.ru - developer"
+  },
+  "live2d": {
+   "date": "2026 - present",
+   "title": "live2d - character rig & animation"
+  },
+  "maya": {
+   "date": "2026 - present",
+   "title": "autodesk maya - learning 3d pipeline"
+  },
+  "ta": {
+   "date": "2026 - present",
+   "title": "technical artist (unity, maya, blender)"
+  },
+  "noxyrium": {
+   "date": "2026 - present",
+   "title": "noxyrium - technical director"
+  }
+ },
+ "uses": {
+  "lead": "the software i actually open.",
+  "create": {
+   "h": "create",
+   "items": [
+    "Blender",
+    "Goo Engine",
+    "After Effects",
+    "Photoshop",
+    "Clip Studio Paint"
+   ],
+   "icon": "ic:palette",
+   "icons": {
+    "Blender": "ic:blender",
+    "Goo Engine": "ic:shape-outline",
+    "After Effects": "ic:adobeaftereffects",
+    "Photoshop": "ic:adobephotoshop",
+    "Clip Studio Paint": "ic:clipstudio"
+   }
+  },
+  "code": {
+   "h": "code",
+   "items": [
+    "C++",
+    "C#",
+    "Python",
+    "vanilla HTML/CSS/JS"
+   ],
+   "icon": "ic:code-tags",
+   "icons": {
+    "C++": "ic:cplusplus",
+    "C#": "ic:csharp",
+    "Python": "ic:python",
+    "vanilla HTML/CSS/JS": "ic:html5"
+   }
+  },
+  "reverse": {
+   "h": "reverse",
+   "items": [
+    "IDA Pro",
+    "Cheat Engine"
+   ],
+   "icon": "ic:magnify",
+   "icons": {
+    "IDA Pro": "ic:file-search-outline",
+    "Cheat Engine": "ic:crosshairs"
+   }
+  },
+  "runtime": {
+   "h": "runtime",
+   "items": [
+    "Unity",
+    "OpenGL / GLSL"
+   ],
+   "icon": "ic:cube-outline",
+   "icons": {
+    "Unity": "ic:unity",
+    "OpenGL / GLSL": "ic:opengl"
+   }
+  }
+ },
+ "hw": {
+  "lead": "the desk i work on.",
+  "items": [
+   {
+    "k": "cpu",
+    "v": "Intel Core i5-10400F"
+   },
+   {
+    "k": "memory",
+    "v": "32 GB"
+   },
+   {
+    "k": "gpu",
+    "v": "NVIDIA GeForce RTX 4060 8 GB"
+   },
+   {
+    "k": "storage",
+    "v": "1 TB SSD"
+   },
+   {
+    "k": "display",
+    "v": "1920×1080 · 60 Hz"
+   },
+   {
+    "k": "os",
+    "v": "Windows 11 Pro"
+   },
+   {
+    "k": "keyboard",
+    "v": "Ajazz AK820 Pro"
+   },
+   {
+    "k": "mouse",
+    "v": "Ajazz AJ179 Pro"
+   },
+   {
+    "k": "tablet",
+    "v": "XPPen Deco 640"
+   }
+  ]
+ },
+ "faq": {
+  "lead": "short answers. telegram for the long ones.",
+  "items": [
+   {
+    "q": "what do i call you?",
+    "a": "artyom (zazary)."
+   },
+   {
+    "q": "what do you do?",
+    "a": "steam artwork, 2d/3d design, software (c++, c#, python, nasm), reverse engineering."
+   },
+   {
+    "q": "where is the portfolio?",
+    "a": "this site - zazaryx.github.io. open any piece and the workflow + final are right there."
+   },
+   {
+    "q": "how do we talk?",
+    "a": "telegram bot @zazarymaru_bot is the main channel. email if you prefer a thread. replies in 2-6 hours."
+   },
+   {
+    "q": "what timezone?",
+    "a": "utc+7 (msk +4 hours, kemerovo)."
+   },
+   {
+    "q": "how do i pay?",
+    "a": "via donatealerts if you're abroad. if you're in russia / cis, you can also pay via sbp (russian fast payment system) or by bank card. 50% upfront before i start, 50% after you approve the final. no work without the upfront payment."
+   },
+   {
+    "q": "schedule and deadlines?",
+    "a": "i take orders in the second half of the day and on weekends. exact deadline comes after i read the brief."
+   },
+   {
+    "q": "what is the workflow?",
+    "a": "i share intermediate stages (sketches, 3d drafts, rough cuts, software builds) so we steer in the right direction."
+   },
+   {
+    "q": "what about revisions?",
+    "a": "reasonable revisions on the brief are free. full re-concept or a from-scratch redo is paid extra."
+   },
+   {
+    "q": "what do you need from me?",
+    "a": "a clear brief, references / examples (for design / 3d) or a technical task description (for software)."
+   },
+   {
+    "q": "how do i receive the result?",
+    "a": "final animated / static file (.gif, .png, .mp4) optimised for steam, or 3d renders / source files, or a built piece of software (.exe, source on agreement). rights transfer after full payment."
+   },
+   {
+    "q": "what if i cancel?",
+    "a": "if you cancel after i started, the upfront payment is not refunded (covers the time already spent)."
+   },
+   {
+    "q": "what do you not take?",
+    "a": "online games (no cheats / mods for online games), scam projects, and tasks i cannot stand behind."
+   },
+   {
+    "q": "what does a commission start at?",
+    "a": "the price list opens at 500 rub for a static avatar, banner or preview and tops out at 4 000 rub for a full steam profile pack. the numbers there are approximate and the currency switches next to them; the exact figure comes after i read the brief."
+   },
+   {
+    "q": "can you animate artwork i already have?",
+    "a": "yes - that is the animated steam artwork line, from 1 500 rub, priced as heavy animation with detailing and sliced layers. layers kept apart make it easier to plan; from a flat image i have to cut the parts out first."
+   },
+   {
+    "q": "what exactly do you do in 3d?",
+    "a": "3d elements inside a 2d piece, a scene build and render for a product or an environment, and a complex scene with post or animation - from 1 000, 1 500 and 2 500 rub. the 3d side of the portfolio is still growing, and the pricing reflects that."
+   },
+   {
+    "q": "which programs do you work in?",
+    "a": "the uses block lists what i actually open: blender, goo engine, after effects, photoshop and clip studio paint for the visual side, c++, c#, python and plain html/css/js for code, ida pro and cheat engine for reverse work, unity and opengl/glsl for realtime."
+   },
+   {
+    "q": "do i get the sources?",
+    "a": "the split is the same as in the price list: a finished file for design and animation, renders or source files for 3d, a working build for software with the source on agreement. rights transfer once the order is paid in full."
+   },
+   {
+    "q": "how do we actually start?",
+    "a": "open the brief constructor under the price or in contacts, answer what you know, press send and it goes straight to @zazarymaru_bot."
+   },
+   {
+    "q": "what if i see it is going the wrong way?",
+    "a": "intermediate stages reach you before the final: sketches, 3d drafts, rough cuts, a build. that way a wrong direction gets fixed while it is still cheap. fixes inside the brief are free, a full re-concept is billed separately."
+   },
+   {
+    "q": "can i write in english?",
+    "a": "yes. the portfolio has english, russian, japanese and chinese versions and the price list converts currency, so write in english or russian - whichever is easier for you."
+   }
+  ],
+  "price": {
+   "from": "from {p}",
+   "note": "exact price depends on complexity, scope and deadline (+30-50% for \"needed tomorrow\").",
+   "design": {
+    "title": "design and steam artwork",
+    "kanji": "画",
+    "items": [
+     {
+      "name": "static avatar / banner / preview",
+      "price": "from 500 rub"
+     },
+     {
+      "name": "animated steam artwork (heavy animation, detailing, sliced layers)",
+      "price": "from 1 500 rub"
+     },
+     {
+      "name": "full steam profile pack, turnkey",
+      "price": "from 4 000 rub"
+     }
+    ]
+   },
+   "threeD": {
+    "title": "3d graphics and compositing",
+    "kanji": "界",
+    "note": "i am actively expanding my 3d portfolio, hence the pricing.",
+    "items": [
+     {
+      "name": "3d elements integrated into a 2d design / art",
+      "price": "from 1 000 rub"
+     },
+     {
+      "name": "3d scene build and render (product, environment)",
+      "price": "from 1 500 rub"
+     },
+     {
+      "name": "complex 3d scene + post / animation",
+      "price": "from 2 500 rub"
+     }
+    ]
+   },
+   "dev": {
+    "title": "software (c++, c#, python, nasm)",
+    "kanji": "剣",
+    "items": [
+     {
+      "name": "scripts / parsers / auto-clickers (python)",
+      "price": "from 1 000 rub"
+     },
+     {
+      "name": "telegram / discord bots",
+      "price": "from 1 500 rub"
+     },
+     {
+      "name": "utilities / gui apps (c++, c#)",
+      "price": "from 2 000 rub"
+     },
+     {
+      "name": "low-level tools / software (nasm / c++)",
+      "price": "from 4 000 rub"
+     }
+    ]
+   },
+   "reverse": {
+    "title": "reverse engineering and modding",
+    "kanji": "道",
+    "items": [
+     {
+      "name": "program dump / unpacking / analysis",
+      "price": "from 2 000 rub"
+     },
+     {
+      "name": "trainers / cheats for offline games",
+      "price": "from 3 000 rub"
+     }
+    ]
+   },
+   "currencyNote": "prices are approximate. final quote after reading the brief.",
+   "terms": {
+    "title": "how the order works",
+    "items": [
+     {
+      "t": "what you get",
+      "b": "a file ready for steam (.gif, .png, .mp4), 3d renders or source files, or a built program (.exe). source code for software on agreement."
+     },
+     {
+      "t": "revisions",
+      "b": "reasonable fixes inside the brief are free. a full change of concept or a redo from scratch is billed extra."
+     },
+     {
+      "t": "payment",
+      "b": "50% before i start, 50% after you approve the final. i do not start without the upfront part."
+     },
+     {
+      "t": "deadlines",
+      "b": "i name the deadline after reading the brief. orders go in the second half of the day and on weekends. a rush job is +30-50%."
+     },
+     {
+      "t": "stages",
+      "b": "i show the intermediate work: sketches, 3d drafts, rough cuts, builds. we correct the direction early, not at the end."
+     },
+     {
+      "t": "rights",
+      "b": "they transfer to you after the full payment."
+     }
+    ]
+   }
+  }
+ },
+ "contact": {
+  "lead": "send a brief first; longer back-and-forth goes through the telegram bot.",
+  "cta": "discuss a project",
+  "wechat": "wechat",
+  "wechatHint": "scan QR to add",
+  "wechatTitle": "scan to add on wechat",
+  "wechatIdLabel": "Wechat ID",
+  "wechatCopy": "Copy Wechat ID",
+  "wechatCopied": "copied",
+  "tgGroup": "telegram channel",
+  "tgGroupDesc": "public channel about life & updates",
+  "xHint": "drawings, WIP and release notes",
+  "emailHint": "click to open",
+  "emailCopied": "copied!",
+  "emailTitle": "drop a line",
+  "emailIdLabel": "Address",
+  "emailCopy": "Copy email",
+  "emailOpen": "open in mail app",
+  "emailHintModal": "copy the address or tap to open your mail client"
+ },
+ "modal": {
+  "fwTask": "task",
+  "fwFlow": "workflow",
+  "fwLessons": "lessons",
+  "fwProblem": "problem",
+  "fwTakeaway": "takeaway",
+  "zoomHint": "click to close",
+  "published": "created",
+  "processCase": "process case",
+  "caseNotRecorded": "no process recording for this one.",
+  "casePlay": "Makima GFX creation process"
+ },
+ "aboutText": "<p>hey, i'm artyom. developer, artist and technical lead. i work across the stack, from low-level c++ and assembly to c#, python and the web. most of what i do sits in systems programming, reverse engineering and visual work.</p><p>every project gets the same discipline: clear naming, clean pipelines, revisions you can predict. whether i am analysing a binary in ida pro, building an opengl renderer or animating a steam loop, technical rigour and aesthetic intent have to hold together.</p><p>right now i am <span class=\"highlight\">technical director</span> at <span class=\"highlight\">noxyrium</span>, a minecraft server in development. i am also training as a <span class=\"highlight\">technical artist</span>, with hlsl shaders at the art-engine boundary as the next step, and i keep exploring 2d/3d animation, illustration and stylized worlds in blender with goo engine.</p>",
+ "experienceHtml": {
+  "csharp": "<p>first real c# project. here i learned oop, async, and what \"managed runtime\" actually means. started with console apps and small tools.</p>",
+  "unity": "<p>built my first playable games in <strong>unity</strong> with c#: scenes, prefabs, coroutines, the asset pipeline. shipped a couple of small prototypes.</p>",
+  "blender": "<p>picked up <strong>blender</strong> for 3d modelling, sculpting and basic game dev. made my first environments, learned hard-surface modelling, and laid the foundation for all the 3d work since.</p>",
+  "cpp": "<p>went low-level with <strong>c++</strong> and systems programming: memory management, build systems, code that actually touches the metal. it fed straight into the engine work later.</p>",
+  "reverse": "<p>reverse engineering: reading binaries, mapping structures, writing tooling around disassembly. the debugging instincts i sharpened here show up in everything else.</p>",
+  "opengl": "<p>building a low-level 3d renderer with modern <strong>opengl</strong>, glfw, glad and glm: custom vertex and fragment shaders in <strong>glsl</strong>, mvp pipelines, lighting, geometry. the technical artist path runs through here.</p>",
+  "design": "<p>full design practice: visual identity, ui composition, typography, branding. avatars, gfx assets, thumbnails and promo material in photoshop, after effects and blender, with motion experiments for dynamic visual content.</p>",
+  "animation": "<p>original animation in 2d and 3d. in <strong>blender</strong>: character and object rigging, keyframe animation, cinematic renders. in <strong>after effects</strong>: layer separation, compositing, motion graphics, video intros.</p>",
+  "drawing": "<p>learning to draw in anime style. anatomy, gesture, colour, stylisation. main tool is <strong>clip studio paint</strong>, with photoshop for processing. still practising character sketches and backgrounds.</p>",
+  "live2d": "<p>studying <strong>live2d</strong> for character rigging and animation, the format behind vtuber and gacha workflows. building a portfolio piece around the toji character (see <em>toji 2d</em> in the portfolio).</p>",
+  "website": "<p>designed and built this portfolio from scratch in plain html, css and javascript, no frameworks: parallax video layers, language switching, sakura, custom cursor, effects toggle. it is both my portfolio and a lab for pure front-end.</p>",
+  "northmine": "<p>worked as a developer on <strong>northmine.ru</strong>, a minecraft server project. server-side scripting, configuration, and small plugins. shipped in production, then moved on to <em>noxyrium</em>.</p>",
+  "maya": "<p>learning <strong>autodesk maya</strong> as a third 3d package next to blender and after effects, focused on industry rigging, character animation and studio pipelines, so the 3d portfolio ships in a professional workflow.</p>",
+  "ta": "<p>studying as a <strong>technical artist</strong> across <strong>unity, maya and blender</strong>. i write custom shaders in <strong>glsl and hlsl</strong>, build render pipelines, and automate the repetitive parts with <strong>python scripts in maya</strong> and <strong>blender add-ons</strong> (geometry nodes, bpy, asset batchers, export pipelines). the bridge between code and art, including the boring parts nobody wants to click through by hand.</p>",
+  "noxyrium": "<p>technical director at <strong>noxyrium</strong>, an atmospheric minecraft server in active development: server architecture, performance, custom plugins, infrastructure, and the technical team.</p>"
+ },
+ "projects": {
+  "flourite": {
+   "title": "Flourite",
+   "desc": "flourite from arknights: endfield as a detailed steam loop, with the illustration moving over a painted field.",
+   "tag": "Animation",
+   "kanji": "剣",
+   "status": "live",
+   "video": "portfolio/sfrayss_1.webm",
+   "task": "build a steam loop for flourite with real character animation instead of a still image with a small wobble.",
+   "steps": [
+    "pre-production. i split the client art into pieces: 68 layers after the cut.",
+    "animation and fx: keyframes through the body and cloth, turbulence on the frame, blur and glow to keep the loop going.",
+    "post: colour, grain, glow, final render. exported without clipping the edges."
+   ],
+   "problem": "the comp got heavy: too many effects in one timeline and too many unnamed layers to keep track of.",
+   "takeaway": "naming layers and precomps from the start saved the project, and exporting in clean pieces avoided cropped edges.",
+   "published": "May 2026",
+   "publishedISO": "2026-05"
+  },
+  "toji": {
+   "title": "Toji Avatar GFX",
+   "desc": "Personal social avatar - cold-blue neon character composition.",
+   "tag": "GFX",
+   "kanji": "冷",
+   "status": "live",
+   "image": "portfolio/toji.webp",
+   "task": "make a social avatar: cut the character out, put him on a new background, then add lighting, overlays and a cold blue atmosphere.",
+   "steps": [
+    "cut the character out and cleaned the edges",
+    "put him on a dark tech background",
+    "added custom lighting, glow, overlays and a cold blue grade",
+    "final contrast and sharpening pass"
+   ],
+   "problem": "the hair had artifacts and fringing after the cutout. finding a background and overlay combination that worked took several tries.",
+   "takeaway": "hair clean-up and edge refinement took longer than the effects, and mattered more than the lighting.",
+   "published": "December 2025",
+   "publishedISO": "2025-12"
+  },
+  "tojil2d": {
+   "title": "Toji Live2D",
+   "desc": "Live2D animation in progress - rig and motion for Toji Fushiguro. Separate from the GFX avatar.",
+   "tag": "Live2D",
+   "kanji": "動",
+   "status": "wip"
+  },
+  "greenvert": {
+   "title": "Zani Avatar GFX",
+   "desc": "Vertical character poster - toxic green atmosphere.",
+   "tag": "GFX",
+   "kanji": "緑",
+   "status": "live",
+   "image": "portfolio/backgroundPfone3.webp",
+   "task": "build a tall vertical piece for a phone wallpaper or poster: green mood, energy effects, the character in focus.",
+   "steps": [
+    "placed and posed the character",
+    "heavy green grade with fog and smoke",
+    "added particles, glow and background symbols",
+    "final light wrap and contrast"
+   ],
+   "problem": "the skin and legs got blown out from stacking too many light layers.",
+   "takeaway": "control highlights earlier; curves and selective light worked better than layered white glows.",
+   "published": "December 2025",
+   "publishedISO": "2025-12"
+  },
+  "banner": {
+   "title": "Gabimaru Banner GFX",
+   "desc": "Wide tech / cyber banner with character and custom typography.",
+   "tag": "GFX",
+   "kanji": "旗",
+   "status": "live",
+   "image": "portfolio/banner.webp",
+   "task": "design a wide header banner in a black-and-white tech style, with the character and the ZAZARY type carrying the branding.",
+   "steps": [
+    "cut the character out and added a subtle outline and glow",
+    "built the geometric tech elements: lines, dots, grid",
+    "custom type treatment for ZAZARY",
+    "balanced the composition and added soft light streaks"
+   ],
+   "problem": "the white stroke around the character looked cheap on the shoulder.",
+   "takeaway": "a soft light wrap or thin outer glow looked better than a hard stroke.",
+   "published": "August 2025",
+   "publishedISO": "2025-08"
+  },
+  "benim": {
+   "title": "Benimaru Avatar GFX",
+   "desc": "Blue energy character composition.",
+   "tag": "GFX",
+   "kanji": "蒼",
+   "status": "live",
+   "image": "portfolio/benim.webp",
+   "task": "make a blue-toned character piece with energy effects and one clear focal point.",
+   "steps": [
+    "isolated the character",
+    "blue lighting and rim light",
+    "energy overlays, particles, atmosphere",
+    "colour grade and final polish"
+   ],
+   "problem": "the effects could overpower the character if left unchecked.",
+   "takeaway": "the face and upper body had to stay readable; effects should support the subject, not bury it.",
+   "published": "March 2026",
+   "publishedISO": "2026-03"
+  },
+  "gojo": {
+   "title": "Gojo Avatar GFX",
+   "desc": "Square avatar / profile piece - chrome type + purple magic atmosphere.",
+   "tag": "GFX",
+   "kanji": "紫",
+   "status": "live",
+   "image": "portfolio/gojos2.webp",
+   "task": "make a square avatar with chrome lettering and purple lighting.",
+   "steps": [
+    "placed the character and set the lighting",
+    "chrome-style text behind the figure",
+    "purple energy, glow, particles and floral elements",
+    "final grade and vignette"
+   ],
+   "problem": "looking back, the suit is overexposed. it was my first full composition with a character integrated into it, and the highlight balance got away from me.",
+   "takeaway": "check bright clothing separately before export; character integration needs controlled highlights, local curves and a short break before the final review.",
+   "published": "October 2025",
+   "publishedISO": "2025-10"
+  },
+  "quest": {
+   "title": "Quest 3",
+   "desc": "product key visual: meta quest 3 headset and controllers.",
+   "tag": "3D",
+   "kanji": "品",
+   "status": "live",
+   "image": "portfolio/quest323.webp",
+   "task": "a clean product shot of the quest 3 with floating controllers, a hexagon podium and a blue tech atmosphere. no text.",
+   "steps": [
+    "placed the product and set up the lighting",
+    "hexagon podium and circular neon base",
+    "positioned the controllers and added rim light",
+    "dark blue environment, glow, reflections, final grade"
+   ],
+   "problem": "an earlier version had russian callouts and the source file was lost, so i rebuilt it clean and text-free.",
+   "takeaway": "keep layered sources. a text-free visual works for any language and can take EN/RU overlays later.",
+   "published": "January 2026",
+   "publishedISO": "2026-01"
+  },
+  "goo": {
+   "title": "Stylized Worlds",
+   "desc": "learning stylized worlds in blender with goo engine: look, lighting, a painted 3d space.",
+   "tag": "3D",
+   "kanji": "界",
+   "status": "wip"
+  },
+  "chars": {
+   "title": "Anime Form",
+   "desc": "starting to model anime characters: structure, volumes, topology. stylized shading the way goo engine and unity hold a painted look.",
+   "tag": "3D",
+   "kanji": "形",
+   "status": "wip"
+  },
+  "noxyrium": {
+   "title": "Noxyrium Identity",
+   "desc": "brand system, banners and server gfx for noxyrium. the visual language of the project, still being forged.",
+   "tag": "GFX",
+   "kanji": "画",
+   "status": "wip"
+  },
+  "forge": {
+   "title": "Forge MDK 1.20.1",
+   "desc": "a minecraft forge 1.20.1 mod on both sides of the connection, client and server: architecture, sync, gameplay systems. in progress.",
+   "tag": "Mod",
+   "kanji": "模",
+   "status": "wip"
+  },
+  "shaders": {
+   "title": "Shader Notes",
+   "desc": "Real-time shader sketches. GLSL now; HLSL next.",
+   "tag": "3D",
+   "kanji": "光",
+   "status": "queued"
+  },
+  "maya": {
+   "title": "Learning Maya",
+   "desc": "On the roadmap: 3d modeling, animation, rigging. Preparing for production work in a studio.",
+   "tag": "3D",
+   "kanji": "学",
+   "status": "queued"
+  },
+  "anime": {
+   "title": "Anime Style",
+   "desc": "learning to draw in anime style: anatomy, gesture, colour, stylization. working in clip studio paint.",
+   "tag": "Illustration"
+  },
+  "aecompose": {
+   "title": "AE Compositing",
+   "desc": "learning after effects compositing for animation pieces: layers, masks, easing, sound sync. queued, not live yet.",
+   "tag": "Motion"
+  },
+  "makima": {
+   "title": "Makima Avatar GFX",
+   "desc": "aggressive red anime gfx cover: strong character presence, high-contrast fx, layered compositing.",
+   "tag": "GFX",
+   "kanji": "支",
+   "status": "live",
+   "image": "portfolio/makima.webp",
+   "caseVideo": "cases/makimacase.webm",
+   "caseVideoFallback": "cases/makimacase.mp4",
+   "casePoster": "cases/makimacase-poster.webp",
+   "task": "a red anime banner and cover with the character front and centre, hard contrast and a heavy overlay stack.",
+   "steps": [
+    "upscaled the source with AI, then retouched it by hand and repaired makima's eye after generation.",
+    "built the composition: cut out the character, set large kanji into the background, drew the frames and boundaries.",
+    "graded it deep red and black, then layered lightning, splashes, magic and blood effects, and a noise texture.",
+    "unified the elements and refined the accent light around the hands and face."
+   ],
+   "problem": "after hours of red and dense fx the eye stops noticing overexposure and clutter; i saw the balance problems only after stepping away.",
+   "takeaway": "a 10-15 minute break before the final render made the lighting and focus problems obvious.",
+   "published": "September 2026",
+   "publishedISO": "2026-09"
+  },
+  "gojobot": {
+   "title": "Gojo Bot Avatar",
+   "desc": "black-and-white manga avatar for the studio's commission bot, ink contrast over a deep blue cosmos.",
+   "image": "portfolio/gojobot.png",
+   "caseVideo": "cases/gojobotcase.webm",
+   "caseVideoFallback": "cases/gojobotcase.mp4",
+   "casePoster": "cases/gojobotcase-poster.webp",
+   "tag": "GFX / BOT",
+   "kanji": "五",
+   "task": "a telegram avatar for the studio's commission bot that still reads at small size and matches the black-and-white manga identity of the other works.",
+   "steps": [
+    "prepared the soft full-colour render as the base for proportions, lighting and the head tilt",
+    "rebuilt the piece in black-and-white manga style: ink contrast, hatching, graphic whites",
+    "built the deep blue cosmic background with vertical kanji columns, particles and energy streaks",
+    "tuned the effects so the silhouette reads first and the atmosphere second"
+   ],
+   "problem": "the background and effects kept fighting the soft, warm mood of the original render; every pass pulled the piece toward something cold and grandiose.",
+   "takeaway": "an avatar is judged at 56 px, not 2048. i tested the crop in a real telegram chat before polishing the background.",
+   "published": "November 2026",
+   "publishedISO": "2026-11"
+  },
+  "evelyn": {
+   "title": "Evelyn · Full Render",
+   "desc": "first piece where i painted a full environment by hand: path, lawn, stones. all 2d, no 3d base. work in progress.",
+   "tag": "Render",
+   "kanji": "景",
+   "status": "wip",
+   "image": "portfolio/evelyn.webp",
+   "task": "render the character and the environment entirely in 2d, with no 3d base: grass, stones, flowers and shadows all drawn by hand.",
+   "steps": [
+    "character: body, skin, fabric and hair from scratch, lit from above so the figure reads against the path.",
+    "environment: lawn, path and kerb. i studied grass, trees and flowers from tutorials on rednote (xiaohongshu), pinterest and reference photos.",
+    "stones and kerb: layering, silhouette, small debris along the lawn edge.",
+    "Light and shadow: cast shadows from the figure and from objects in the scene."
+   ],
+   "problem": "the grass and flower patches still come out chaotic and need smoothing, some stone shapes do not work, there are too few cast shadows, and the scene is missing props that would complete it.",
+   "takeaway": "build grass in clusters instead of single blades, calm the background contrast, settle a stone's silhouette before the detail, and block in the shadows and the second plane early.",
+   "caseNote": "The speedpaint drops once the piece is finished."
+  }
+ },
+ "experienceSummary": "what i have been up to",
+ "experienceCollapsed": "tap to expand",
+ "experienceExpanded": "collapse",
+ "closeMenu": "Close menu",
+ "experienceSortLabel": "Toggle order (oldest / newest first)",
+ "sortAsc": "oldest first",
+ "sortDesc": "newest first",
+ "brief": {
+  "title": "build the brief here",
+  "lead": "nine short questions, then anything you want to add. the message writes itself and goes straight to @zazarymaru_bot.",
+  "taskLabel": "what do you need",
+  "taskOptions": [
+   "steam artwork or 2d design",
+   "3d graphics or compositing",
+   "software: bot, script, app",
+   "reverse engineering or a mod",
+   "not sure yet, i need advice"
+  ],
+  "deadlineLabel": "when you need it",
+  "deadlineOptions": [
+   "as fast as possible (+30-50%)",
+   "1-2 weeks",
+   "about a month",
+   "no rush"
+  ],
+  "budgetLabel": "budget",
+  "budgetOptions": [
+   "as in the price list",
+   "a bit above the price list",
+   "let us discuss"
+  ],
+  "haveLabel": "what you already have",
+  "haveOptions": [
+   "references or examples",
+   "a written task",
+   "source files or a build",
+   "only an idea"
+  ],
+  "notesLabel": "add anything else",
+  "notesPlaceholder": "character, size, resolution, engine, anything about the deadline",
+  "previewLabel": "what i will read",
+  "cta": "open in telegram",
+  "botCta": "send via bot",
+  "intro": "Hello! I put together a short brief:",
+  "outro": "If anything is missing, just ask.",
+  "copy": "copy the text",
+  "copied": "copied",
+  "reset": "clear",
+  "note": "the brief goes straight to @zazarymaru_bot. nothing is stored on this site.",
+  "needTask": "pick what you need first",
+  "empty": "a short description helps a lot - even two sentences",
+  "placeLabel": "where it lands",
+  "placeOptions": [
+   "steam: avatar, banner or preview",
+   "steam: full profile pack",
+   "social: avatar or header",
+   "my own site or a stream overlay",
+   "not decided yet"
+  ],
+  "motionLabel": "static or moving",
+  "motionOptions": [
+   "static image",
+   "looped animation",
+   "3d elements inside the frame",
+   "not sure, suggest it"
+  ],
+  "styleLabel": "mood and colour",
+  "styleOptions": [
+   "dark and cold",
+   "bright and loud",
+   "soft and muted",
+   "high contrast with fx",
+   "match my reference"
+  ],
+  "castLabel": "what is in the frame",
+  "castOptions": [
+   "one character",
+   "two or three characters",
+   "a crowd or a whole scene",
+   "no character: object, logo or type"
+  ],
+  "deliverLabel": "what you need in hand",
+  "deliverOptions": [
+   "the final file",
+   "layered project or sources",
+   "an export ready for steam",
+   "the build and the code"
+  ],
+  "linkLabel": "a link to references or a spec",
+  "linkPlaceholder": "paste a link - it goes through as text, nothing opens on its own",
+  "contactOk": "you can dm me on telegram about this order",
+  "sentOk": "ticket created. open @zazarymaru_bot and press start to follow status.",
+  "sendFail": "could not send. copy the text and send it in telegram.",
+  "payLabel": "payment method",
+  "payOptions": [
+   "DonateAlerts",
+   "RU card / SBP",
+   "Telegram Stars",
+   "PlateGa (soon)",
+   "WeChat Pay (soon)",
+   "my own (describe in notes)"
+  ],
+  "miniappCta": "open in the mini app with data"
+ }
+}
